@@ -40,6 +40,11 @@ class Top(IoObject, MechManager, ModbusDataObject):
             self.__dict__[variable] = ModuleStateChannel()
             self.modules.append(self.__dict__[variable])
             self.module_names[self.__dict__[variable]] = f'А{i}'
+        for i in (33, 34):
+            variable = f'm_di_{i:02}'
+            self.__dict__[variable] = ModuleStateChannel()
+            self.modules.append(self.__dict__[variable])
+            self.module_names[self.__dict__[variable]] = f'А{i}'
         self.last_module_states = [None for _ in self.modules]
         self.start_time = time.time()
 
@@ -125,6 +130,7 @@ class Top(IoObject, MechManager, ModbusDataObject):
             modules = self.modules
             modules_word_1 = self._pack_word(modules[0:16])
             modules_word_2 = self._pack_word(modules[16:32])
+            modules_word_3 = self._pack_word(modules[32:48])
             out = {
                 self.mb_cells_idx - start_addr + 0: 1111,
                 self.mb_cells_idx - start_addr + 1: 2222,
@@ -133,6 +139,7 @@ class Top(IoObject, MechManager, ModbusDataObject):
                 self.mb_cells_idx - start_addr + 4: status,
                 self.mb_cells_idx - start_addr + 5: modules_word_1,
                 self.mb_cells_idx - start_addr + 6: modules_word_2,
+                self.mb_cells_idx - start_addr + 7: modules_word_3,
             }
             return out
         return {}

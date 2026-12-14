@@ -19,6 +19,12 @@ function Mechanism(name, title) {
         this.current = null
         this.warning_current_limit = null
     }
+    try {
+        this.error_code = getTag('main', name + '_fault_cause')
+    }
+    catch (error) {
+        this.error_code = null
+    }
 }
 
 Mechanism.prototype.setEnable = function(enable) {
@@ -162,6 +168,7 @@ function showDlg(mech_name) {
         getScreen('engine_dlg').getObject('lbl_state_eng').hide()
         getScreen('engine_dlg').getObject('di_closed').show()
         getScreen('engine_dlg').getObject('spin_current_limit').setEnabled(false)
+        getScreen('engine_dlg').getObject('lbl_error_desc').setVisible(false)
     }
 	else {
         getGlobalVar('dlg_pusk_btn').setStringData('Пуск')
@@ -178,6 +185,16 @@ function showDlg(mech_name) {
         else {
             getGlobalVar('dlg_warning_current_limit').setBindSpeaker(getGlobalVar('fake_bind'))
             getScreen('engine_dlg').getObject('spin_current_limit').setEnabled(false)
+        }
+        if ( current.error_code ) {
+            getGlobalVar('dlg_error_code').setBindSpeaker(current.error_code)
+            getScreen('engine_dlg').getObject('lbl_error_desc').setVisible(true)
+            scadaPrint('show')
+        } 
+        else {
+            getGlobalVar('dlg_error_code').setBindSpeaker(getGlobalVar('fake_bind'))
+            getScreen('engine_dlg').getObject('lbl_error_desc').setVisible(false)
+            scadaPrint('hide')
         }
     }
 }

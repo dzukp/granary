@@ -111,7 +111,7 @@
                 <LabelProperties TextAlign="132"/>
             </MnemoObject>
             <MnemoObject Cursor="0" Comment="" Type="XMnemoRectangle" Name="Rectangle_315" ToolTip="" MnemoLayer="modules" Group="Group_TextLabel_314">
-                <Geometry rect.top="40" rect.bottom="979" rect.left="2440" rect.right="2539"/>
+                <Geometry rect.top="40" rect.bottom="1039" rect.left="2440" rect.right="2539"/>
                 <StandartProperies Freeze="0">
                     <Palette SystemPalette="1"/>
                     <EventList/>
@@ -8234,6 +8234,70 @@
                     <State g="128" r="128" a="255" b="128"/>
                 </States>
             </MnemoObject>
+            <MnemoObject Cursor="0" Comment="" Type="XMnemoTextLabel" Name="m_di_33_label" ToolTip="" MnemoLayer="general" Group="Group_TextLabel_314">
+                <Geometry rect.top="980" rect.bottom="999" rect.left="2480" rect.right="2499"/>
+                <StandartProperies Freeze="0">
+                    <Palette SystemPalette="1"/>
+                    <EventList/>
+                    <ActionList/>
+                    <ListenersList/>
+                </StandartProperies>
+                <HTML html="0"/>
+                <Text Angle="0" string="A33" format=""/>
+                <Transparency Value="1"/>
+                <Font size="12" family="MS Shell Dlg 2" bold="0" underline="0" strikeOut="0" italic="0"/>
+                <LabelProperties TextAlign="132"/>
+            </MnemoObject>
+            <MnemoObject Cursor="0" Comment="" Type="XMnemoRectangle" Name="m_di_33" ToolTip="" MnemoLayer="general" Group="Group_TextLabel_314">
+                <Conversion Type="1" Bit="15"/>
+                <Geometry rect.top="980" rect.bottom="999" rect.left="2510" rect.right="2529"/>
+                <StandartProperies Freeze="0">
+                    <Palette SystemPalette="1"/>
+                    <EventList/>
+                    <ActionList/>
+                    <ListenersList/>
+                </StandartProperies>
+                <Color g="255" r="255" a="255" b="255"/>
+                <RectangleProperties Rounded="0" Brush="0" PenWidth="1" Frame="0">
+                    <PenColor g="0" r="0" a="255" b="0"/>
+                </RectangleProperties>
+                <States>
+                    <State g="0" r="128" a="255" b="0"/>
+                    <State g="128" r="128" a="255" b="128"/>
+                </States>
+            </MnemoObject>
+            <MnemoObject Cursor="0" Comment="" Type="XMnemoTextLabel" Name="m_di_34_label" ToolTip="" MnemoLayer="general" Group="Group_TextLabel_314">
+                <Geometry rect.top="1010" rect.bottom="1029" rect.left="2480" rect.right="2499"/>
+                <StandartProperies Freeze="0">
+                    <Palette SystemPalette="1"/>
+                    <EventList/>
+                    <ActionList/>
+                    <ListenersList/>
+                </StandartProperies>
+                <HTML html="0"/>
+                <Text Angle="0" string="A34" format=""/>
+                <Transparency Value="1"/>
+                <Font size="12" family="MS Shell Dlg 2" bold="0" underline="0" strikeOut="0" italic="0"/>
+                <LabelProperties TextAlign="132"/>
+            </MnemoObject>
+            <MnemoObject Cursor="0" Comment="" Type="XMnemoRectangle" Name="m_di_34" ToolTip="" MnemoLayer="general" Group="Group_TextLabel_314">
+                <Conversion Type="1" Bit="0"/>
+                <Geometry rect.top="1010" rect.bottom="1029" rect.left="2510" rect.right="2529"/>
+                <StandartProperies Freeze="0">
+                    <Palette SystemPalette="1"/>
+                    <EventList/>
+                    <ActionList/>
+                    <ListenersList/>
+                </StandartProperies>
+                <Color g="255" r="255" a="255" b="255"/>
+                <RectangleProperties Rounded="0" Brush="0" PenWidth="1" Frame="0">
+                    <PenColor g="0" r="0" a="255" b="0"/>
+                </RectangleProperties>
+                <States>
+                    <State g="0" r="128" a="255" b="0"/>
+                    <State g="128" r="128" a="255" b="128"/>
+                </States>
+            </MnemoObject>
         </MnemoScreen>
         <MnemoScreen FullName="engine_dlg">
             <Properties>
@@ -8314,7 +8378,7 @@
                     <ActionList/>
                     <ListenersList/>
                 </StandartProperies>
-                <Text string=""/>
+                <Text string="Пуск"/>
                 <Font size="8" family="MS Shell Dlg 2" bold="0" underline="0" strikeOut="0" italic="0"/>
                 <IconSizeElem AutoIconResize="1"/>
             </MnemoObject>
@@ -8375,7 +8439,7 @@
                     <ActionList/>
                     <ListenersList/>
                 </StandartProperies>
-                <Text string=""/>
+                <Text string="Стоп"/>
                 <Font size="8" family="MS Shell Dlg 2" bold="0" underline="0" strikeOut="0" italic="0"/>
                 <IconSizeElem IconHeight="16" IconWidth="16" AutoIconResize="0"/>
             </MnemoObject>
@@ -8755,6 +8819,21 @@
                 </StandartProperies>
                 <SpinBoxProperties Step="1" Decimals="0" Min="0" Max="100"/>
                 <Font size="8" family="MS Shell Dlg 2" bold="0" underline="0" strikeOut="0" italic="0"/>
+            </MnemoObject>
+            <MnemoObject Cursor="0" Comment="" Type="XMnemoTextLabel" Name="lbl_error_desc" ToolTip="" MnemoLayer="general">
+                <Geometry rect.top="360" rect.bottom="399" rect.left="20" rect.right="159"/>
+                <StandartProperies Freeze="0">
+                    <Palette SystemPalette="1"/>
+                    <EventList/>
+                    <ActionList/>
+                    <ListenersList/>
+                </StandartProperies>
+                <DataModel ModelColumn="2" ModelName="Custom model 0"/>
+                <HTML html="1"/>
+                <Text Angle="0" string="-" format=""/>
+                <Transparency Value="1"/>
+                <Font size="11" family="MS Shell Dlg 2" bold="1" underline="0" strikeOut="0" italic="0"/>
+                <LabelProperties TextAlign="1"/>
             </MnemoObject>
         </MnemoScreen>
         <MnemoScreen FullName="siren_dlg">
@@ -10164,11 +10243,14 @@
                         <Listener Path="main" Type="XMnemoRectangle" Name="m_ai_32"/>
                         <Listener Path="main" Type="XMnemoRectangle" Name="m_ai_31"/>
                         <Listener Path="main" Type="XMnemoRectangle" Name="Rectangle_353"/>
+                        <Listener Path="main" Type="XMnemoRectangle" Name="m_di_33"/>
                     </ListenersList>
                     <FilterList/>
                 </Tag>
-                <Tag Active="1" DataFormat="UInt16" Comment="" Marker="0" Type="Output register" Sense="Stable" Name="hr_9" Units="....." Location="9" IsReadTag="0">
-                    <ListenersList/>
+                <Tag Active="1" DataFormat="UInt16" Comment="" Marker="0" Type="Output register" Sense="Stable" Name="top_modules_3" Units="....." Location="9" IsReadTag="0">
+                    <ListenersList>
+                        <Listener Path="main" Type="XMnemoRectangle" Name="m_di_34"/>
+                    </ListenersList>
                     <FilterList/>
                 </Tag>
                 <Tag Active="1" Comment="" Marker="0" Type="Output register" Sense="Stable" Name="hr_10" Units="....." Location="10" IsReadTag="0">
@@ -10465,7 +10547,7 @@
                     <ListenersList/>
                     <FilterList/>
                 </Tag>
-                <Tag Active="1" Comment="" Marker="0" Type="Output register" Sense="Stable" Name="hr_77" Units="....." Location="77" IsReadTag="0">
+                <Tag Active="1" DataFormat="UInt16" Comment="" Marker="0" Type="Output register" Sense="Stable" Name="m3_4_fault_cause" Units="....." Location="77" IsReadTag="0">
                     <ListenersList/>
                     <FilterList/>
                 </Tag>
@@ -10526,11 +10608,15 @@
                     <FilterList/>
                 </Tag>
                 <Tag Active="1" DataFormat="UInt16" Comment="" Marker="0" Type="Output register" Sense="Stable" Name="m3_5_cmd" Units="....." Location="91" IsReadTag="0">
-                    <ListenersList/>
+                    <ListenersList>
+                        <Listener Path="GlobalVariable\" Type="GlobalVariable" Name="dlg_cmd"/>
+                    </ListenersList>
                     <FilterList/>
                 </Tag>
                 <Tag Active="1" Comment="" Marker="0" Type="Output register" Sense="Stable" Name="m3_5_timeout" Units="....." Location="92" IsReadTag="0">
-                    <ListenersList/>
+                    <ListenersList>
+                        <Listener Path="GlobalVariable\" Type="GlobalVariable" Name="dlg_timeout"/>
+                    </ListenersList>
                     <FilterList/>
                 </Tag>
                 <Tag Active="1" DataFormat="UInt16" Comment="" Marker="0" Type="Output register" Sense="Stable" Name="m3_5_status" Units="....." Location="93" IsReadTag="0">
@@ -10539,12 +10625,14 @@
                         <Listener Path="main" Type="XMnemoLine" Name="arrow_m3_5_m8_12"/>
                         <Listener Path="main" Type="XMnemoLine" Name="arrow_m3_5_m8_13"/>
                         <Listener Path="main" Type="XMnemoRectangle" Name="m3_5_current_bottom"/>
+                        <Listener Path="GlobalVariable\" Type="GlobalVariable" Name="dlg_status"/>
                     </ListenersList>
                     <FilterList/>
                 </Tag>
                 <Tag Active="1" Comment="" Marker="0" Type="Output register" Sense="Stable" Name="m3_5_state" Units="....." Location="94" IsReadTag="0">
                     <ListenersList>
                         <Listener Path="main" Type="XMnemoMultiState" Name="m3_5"/>
+                        <Listener Path="GlobalVariable\" Type="GlobalVariable" Name="dlg_state"/>
                     </ListenersList>
                     <FilterList/>
                 </Tag>
@@ -10559,11 +10647,15 @@
                     </FilterList>
                 </Tag>
                 <Tag Active="1" Comment="" Marker="0" Type="Output register" Sense="Stable" Name="m3_5_warning_current_limit" Units="....." Location="96" IsReadTag="0">
-                    <ListenersList/>
+                    <ListenersList>
+                        <Listener Path="GlobalVariable\" Type="GlobalVariable" Name="dlg_warning_current_limit"/>
+                    </ListenersList>
                     <FilterList/>
                 </Tag>
-                <Tag Active="1" Comment="" Marker="0" Type="Output register" Sense="Stable" Name="hr_97" Units="....." Location="97" IsReadTag="0">
-                    <ListenersList/>
+                <Tag Active="1" DataFormat="UInt16" Comment="" Marker="0" Type="Output register" Sense="Stable" Name="m3_5_fault_cause" Units="....." Location="97" IsReadTag="0">
+                    <ListenersList>
+                        <Listener Path="GlobalVariable\" Type="GlobalVariable" Name="dlg_error_code"/>
+                    </ListenersList>
                     <FilterList/>
                 </Tag>
                 <Tag Active="1" Comment="" Marker="0" Type="Output register" Sense="Stable" Name="hr_98" Units="....." Location="98" IsReadTag="0">
@@ -10615,7 +10707,7 @@
                     <ListenersList/>
                     <FilterList/>
                 </Tag>
-                <Tag Active="1" Comment="" Marker="0" Type="Output register" Sense="Stable" Name="hr_107" Units="....." Location="107" IsReadTag="0">
+                <Tag Active="1" DataFormat="UInt16" Comment="" Marker="0" Type="Output register" Sense="Stable" Name="m3_6_fault_cause" Units="....." Location="107" IsReadTag="0">
                     <ListenersList/>
                     <FilterList/>
                 </Tag>
@@ -10667,7 +10759,7 @@
                     <ListenersList/>
                     <FilterList/>
                 </Tag>
-                <Tag Active="1" Comment="" Marker="0" Type="Output register" Sense="Stable" Name="hr_117" Units="....." Location="117" IsReadTag="0">
+                <Tag Active="1" DataFormat="UInt16" Comment="" Marker="0" Type="Output register" Sense="Stable" Name="m6_10_fault_cause" Units="....." Location="117" IsReadTag="0">
                     <ListenersList/>
                     <FilterList/>
                 </Tag>
@@ -10718,7 +10810,7 @@
                     <ListenersList/>
                     <FilterList/>
                 </Tag>
-                <Tag Active="1" Comment="" Marker="0" Type="Output register" Sense="Stable" Name="hr_127" Units="....." Location="127" IsReadTag="0">
+                <Tag Active="1" DataFormat="UInt16" Comment="" Marker="0" Type="Output register" Sense="Stable" Name="m6_9_fault_cause" Units="....." Location="127" IsReadTag="0">
                     <ListenersList/>
                     <FilterList/>
                 </Tag>
@@ -10769,7 +10861,7 @@
                     <ListenersList/>
                     <FilterList/>
                 </Tag>
-                <Tag Active="1" Comment="" Marker="0" Type="Output register" Sense="Stable" Name="hr_137" Units="....." Location="137" IsReadTag="0">
+                <Tag Active="1" DataFormat="UInt16" Comment="" Marker="0" Type="Output register" Sense="Stable" Name="m3_3_fault_cause" Units="....." Location="137" IsReadTag="0">
                     <ListenersList/>
                     <FilterList/>
                 </Tag>
@@ -11218,7 +11310,7 @@
                     <ListenersList/>
                     <FilterList/>
                 </Tag>
-                <Tag Active="1" Comment="" Marker="0" Type="Output register" Sense="Stable" Name="hr_237" Units="....." Location="237" IsReadTag="0">
+                <Tag Active="1" DataFormat="UInt16" Comment="" Marker="0" Type="Output register" Sense="Stable" Name="m6_1_fault_cause" Units="....." Location="237" IsReadTag="0">
                     <ListenersList/>
                     <FilterList/>
                 </Tag>
@@ -11360,7 +11452,7 @@
                     <ListenersList/>
                     <FilterList/>
                 </Tag>
-                <Tag Active="1" Comment="" Marker="0" Type="Output register" Sense="Stable" Name="hr_267" Units="....." Location="267" IsReadTag="0">
+                <Tag Active="1" DataFormat="UInt16" Comment="" Marker="0" Type="Output register" Sense="Stable" Name="m6_2_fault_cause" Units="....." Location="267" IsReadTag="0">
                     <ListenersList/>
                     <FilterList/>
                 </Tag>
@@ -11683,7 +11775,7 @@
                     <ListenersList/>
                     <FilterList/>
                 </Tag>
-                <Tag Active="1" Comment="" Marker="0" Type="Output register" Sense="Stable" Name="hr_337" Units="....." Location="337" IsReadTag="0">
+                <Tag Active="1" DataFormat="UInt16" Comment="" Marker="0" Type="Output register" Sense="Stable" Name="m6_5_fault_cause" Units="....." Location="337" IsReadTag="0">
                     <ListenersList/>
                     <FilterList/>
                 </Tag>
@@ -11735,7 +11827,7 @@
                     <ListenersList/>
                     <FilterList/>
                 </Tag>
-                <Tag Active="1" Comment="" Marker="0" Type="Output register" Sense="Stable" Name="hr_347" Units="....." Location="347" IsReadTag="0">
+                <Tag Active="1" DataFormat="UInt16" Comment="" Marker="0" Type="Output register" Sense="Stable" Name="m6_11_fault_cause" Units="....." Location="347" IsReadTag="0">
                     <ListenersList/>
                     <FilterList/>
                 </Tag>
@@ -11788,7 +11880,7 @@
                     <ListenersList/>
                     <FilterList/>
                 </Tag>
-                <Tag Active="1" Comment="" Marker="0" Type="Output register" Sense="Stable" Name="hr_357" Units="....." Location="357" IsReadTag="0">
+                <Tag Active="1" DataFormat="UInt16" Comment="" Marker="0" Type="Output register" Sense="Stable" Name="m6_4_fault_cause" Units="....." Location="357" IsReadTag="0">
                     <ListenersList/>
                     <FilterList/>
                 </Tag>
@@ -11839,7 +11931,7 @@
                     <ListenersList/>
                     <FilterList/>
                 </Tag>
-                <Tag Active="1" Comment="" Marker="0" Type="Output register" Sense="Stable" Name="hr_367" Units="....." Location="367" IsReadTag="0">
+                <Tag Active="1" DataFormat="UInt16" Comment="" Marker="0" Type="Output register" Sense="Stable" Name="m6_6_fault_cause" Units="....." Location="367" IsReadTag="0">
                     <ListenersList/>
                     <FilterList/>
                 </Tag>
@@ -11890,7 +11982,7 @@
                     <ListenersList/>
                     <FilterList/>
                 </Tag>
-                <Tag Active="1" Comment="" Marker="0" Type="Output register" Sense="Stable" Name="hr_377" Units="....." Location="377" IsReadTag="0">
+                <Tag Active="1" DataFormat="UInt16" Comment="" Marker="0" Type="Output register" Sense="Stable" Name="m6_8_fault_cause" Units="....." Location="377" IsReadTag="0">
                     <ListenersList/>
                     <FilterList/>
                 </Tag>
@@ -12609,7 +12701,7 @@
                     <ListenersList/>
                     <FilterList/>
                 </Tag>
-                <Tag Active="1" Comment="" Marker="0" Type="Output register" Sense="Stable" Name="hr_537" Units="....." Location="537" IsReadTag="0">
+                <Tag Active="1" DataFormat="UInt16" Comment="" Marker="0" Type="Output register" Sense="Stable" Name="m6_7_fault_cause" Units="....." Location="537" IsReadTag="0">
                     <ListenersList/>
                     <FilterList/>
                 </Tag>
@@ -12973,7 +13065,9 @@
     <GlobalVariablesList>
         <Group Marker="0" Name="engine_dlg">
             <GlobalVariable Retained="0" Type="Integer" Marker="0" Comments="" Name="dlg_cmd" Value="0">
-                <ListenersList/>
+                <ListenersList>
+                    <Listener Path="main\" Type="Output register" Name="m3_5_cmd(4-91)"/>
+                </ListenersList>
             </GlobalVariable>
             <GlobalVariable Retained="0" Type="Integer" Marker="0" Comments="" Name="dlg_status" Value="0">
                 <ListenersList>
@@ -12981,17 +13075,20 @@
                     <Listener Path="engine_dlg" Type="XMnemoRectangle" Name="Rectangle_14"/>
                     <Listener Path="engine_dlg" Type="XMnemoRectangle" Name="Rectangle_16"/>
                     <Listener Path="engine_dlg" Type="XMnemoRectangle" Name="di_closed"/>
+                    <Listener Path="main\" Type="Output register" Name="m3_5_status(4-93)"/>
                 </ListenersList>
             </GlobalVariable>
             <GlobalVariable Retained="0" Type="Integer" Marker="0" Comments="" Name="dlg_timeout" Value="0">
                 <ListenersList>
                     <Listener Path="engine_dlg" Type="XMnemoSpinBox" Name="SpinBox_4"/>
+                    <Listener Path="main\" Type="Output register" Name="m3_5_timeout(4-92)"/>
                 </ListenersList>
             </GlobalVariable>
             <GlobalVariable Retained="0" Type="Integer" Marker="0" Comments="" Name="dlg_state" Value="0">
                 <ListenersList>
                     <Listener Path="" Type="DataItem" Name="Custom model 0,0,0"/>
                     <Listener Path="" Type="DataItem" Name="Custom model 0,0,1"/>
+                    <Listener Path="main\" Type="Output register" Name="m3_5_state(4-94)"/>
                 </ListenersList>
             </GlobalVariable>
             <GlobalVariable Retained="0" Type="String" Marker="0" Comments="" Name="dlg_name" Value="">
@@ -13020,6 +13117,13 @@
             <GlobalVariable Retained="0" Type="Integer" Marker="0" Comments="" Name="dlg_warning_current_limit" Value="0">
                 <ListenersList>
                     <Listener Path="engine_dlg" Type="XMnemoSpinBox" Name="spin_current_limit"/>
+                    <Listener Path="main\" Type="Output register" Name="m3_5_warning_current_limit(4-96)"/>
+                </ListenersList>
+            </GlobalVariable>
+            <GlobalVariable Retained="0" Type="Integer" Marker="0" Comments="" Name="dlg_error_code" Value="0">
+                <ListenersList>
+                    <Listener Path="" Type="DataItem" Name="Custom model 0,0,2"/>
+                    <Listener Path="main\" Type="Output register" Name="m3_5_fault_cause(4-97)"/>
                 </ListenersList>
             </GlobalVariable>
         </Group>
@@ -13305,7 +13409,7 @@
     <ConditionsList/>
     <ModelList>
         <DataModel FullName="Custom model 0">
-            <ColumnCount Value="2"/>
+            <ColumnCount Value="3"/>
             <AreasList>
                 <Area TypeArea="Custom">
                     <Name Value="area1"/>
@@ -13330,7 +13434,7 @@
                             <Decor>
                                 <BaseDecor/>
                             </Decor>
-                            <ValueItem Value="0"/>
+                            <ValueItem Value="4"/>
                         </Item>
                         <Item>
                             <Pos Column="1" Row="0"/>
@@ -13352,7 +13456,30 @@
                             <Decor>
                                 <BaseDecor/>
                             </Decor>
-                            <ValueItem Value="0"/>
+                            <ValueItem Value="4"/>
+                        </Item>
+                        <Item>
+                            <Pos Column="2" Row="0"/>
+                            <Type Value="Listener"/>
+                            <Format>
+                                <Type Value="Enum"/>
+                                <Editable Value="1"/>
+                                <DEFAULT Value=""/>
+                                <Property>
+                                    <Element Key="0" Value=""/>
+                                    <Element Key="1" Value="&lt;span style=&quot;color: darkred&quot;>Авария запуска&lt;/span>"/>
+                                    <Element Key="2" Value="&lt;span style=&quot;color: darkred&quot;>Авария останова&lt;/span>"/>
+                                    <Element Key="3" Value="&lt;span style=&quot;color: darkred&quot;>Авария работы&lt;/span>"/>
+                                    <Element Key="4" Value="&lt;span style=&quot;color: darkred&quot;>Подпор&lt;/span>"/>
+                                    <Element Key="5" Value="&lt;span style=&quot;color: darkred&quot;>РДКС&lt;/span>"/>
+                                    <Element Key="6" Value="&lt;span style=&quot;color: darkred&quot;>Сход верх&lt;/span>"/>
+                                    <Element Key="7" Value="&lt;span style=&quot;color: darkred&quot;>Сход низ&lt;/span>"/>
+                                </Property>
+                            </Format>
+                            <Decor>
+                                <BaseDecor/>
+                            </Decor>
+                            <ValueItem Value="2"/>
                         </Item>
                         <Item>
                             <Pos Column="0" Row="1"/>
@@ -13380,6 +13507,19 @@
                             </Decor>
                             <ValueItem Value=""/>
                         </Item>
+                        <Item>
+                            <Pos Column="2" Row="1"/>
+                            <Type Value="Value"/>
+                            <Format>
+                                <Type Value="Base"/>
+                                <Editable Value="1"/>
+                                <Property LENGTH="0" MASK=""/>
+                            </Format>
+                            <Decor>
+                                <BaseDecor/>
+                            </Decor>
+                            <ValueItem Value=""/>
+                        </Item>
                     </ListItems>
                 </Area>
             </AreasList>
@@ -13389,6 +13529,9 @@
                 </Header>
                 <Header>
                     <ValueItem Value="Column 2"/>
+                </Header>
+                <Header>
+                    <ValueItem Value="Column 3"/>
                 </Header>
             </HeaderList>
             <ActiveArea AreaName="area1"/>

@@ -4,7 +4,7 @@ import queue
 from datetime import datetime
 from time import time
 
-from engine import Engine
+from engine import SensoredEngine
 from pylogic.supervisor_manager import BaseSupervisor
 import settings
 
@@ -81,7 +81,7 @@ class TrendRecorder(BaseSupervisor):
         if self.db_path is None:
             self.db_path = settings.DB_PATH
         for obj in self.top_object.get_all_objects():
-            if isinstance(obj, Engine) and obj.ai_current and obj.ai_current.name:
+            if isinstance(obj, SensoredEngine) and obj.ai_current.name:
                 self.add_channel(
                     obj.ai_current, deadband=0.5, name=f'{obj.name}_current'
                 )

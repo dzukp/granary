@@ -1,6 +1,6 @@
 import settings
 from aspiration import Aspiration
-from engine import Engine
+from engine import Engine, SensoredEngine
 from general_system import GeneralSystem
 from releaser import Releaser
 from silo import Silo
@@ -28,7 +28,7 @@ mechanisms = {
         'di_started': 'di_1_4',
     },
     'noria_3_4': {
-        'class': Engine,
+        'class': SensoredEngine,
         'human_name': 'Нория ковшовая 3.4',
         'mb_cells_idx': 70,
         'do_start': 'do_21_3',
@@ -36,6 +36,10 @@ mechanisms = {
         'di_started': 'di_19_2',
         'ai_current': 'ai_31_1',
         'warning_current_limit': 20,
+        'di_podpor': 'di_33_1',
+        'di_speed': 'di_33_2',
+        'di_belt_bottom': 'di_33_3',
+        'di_belt_top': 'di_33_4',
     },
     'fan_13_1': {
         'class': Engine,
@@ -47,51 +51,67 @@ mechanisms = {
     },
     # А1 (DI) / А21 (DO) - noria_3.5 использует последние входы А1
     'noria_3_5': {
-        'class': Engine,
+        'class': SensoredEngine,
         'human_name': 'Нория ковшовая 3.5',
         'mb_cells_idx': 90,
         'do_start': 'do_21_5',
         'di_ready': 'di_1_7',
         'di_started': 'di_1_8',
         'ai_current': 'ai_31_2',
+        'di_podpor': 'di_33_5',
+        'di_speed': 'di_33_6',
+        'di_belt_bottom': 'di_33_7',
+        'di_belt_top': 'di_33_8',
     },
     # А2 (DI) / А21 (DO)
     'noria_3_6': {
-        'class': Engine,
+        'class': SensoredEngine,
         'human_name': 'Нория ковшовая 3.6',
         'mb_cells_idx': 100,
         'do_start': 'do_21_6',
         'di_ready': 'di_2_1',
         'di_started': 'di_2_2',
         'ai_current': 'ai_31_3',
+        'di_podpor': 'di_33_9',
+        'di_speed': 'di_33_10',
+        'di_belt_bottom': 'di_33_11',
+        'di_belt_top': 'di_33_12',
     },
     'conveyer_6_10': {
-        'class': Engine,
+        'class': SensoredEngine,
         'human_name': 'Конвейер скребковый 6.10',
         'mb_cells_idx': 110,
         'do_start': 'do_21_7',
         'di_ready': 'di_2_3',
         'di_started': 'di_2_4',
         'ai_current': 'ai_31_4',
+        'di_podpor': 'di_33_13',
+        'di_speed': 'di_33_14',
     },
     'conveyer_6_9': {
-        'class': Engine,
+        'class': SensoredEngine,
         'human_name': 'Конвейер скребковый 6.9',
         'mb_cells_idx': 120,
         'do_start': 'do_21_8',
         'di_ready': 'di_2_5',
         'di_started': 'di_2_6',
         'ai_current': 'ai_31_5',
+        'di_podpor': 'di_33_15',
+        'di_speed': 'di_33_16',
     },
     # А2 (DI) / А22 (DO)
     'noria_3_3': {
-        'class': Engine,
+        'class': SensoredEngine,
         'human_name': 'Нория ковшовая 3.3',
         'mb_cells_idx': 130,
         'do_start': 'do_22_1',
         'di_ready': 'di_2_7',
         'di_started': 'di_2_8',
         'ai_current': 'ai_31_6',
+        'di_podpor': 'di_33_17',
+        'di_speed': 'di_33_18',
+        'di_belt_bottom': 'di_33_19',
+        'di_belt_top': 'di_33_20',
     },
     # А3 (DI) / А22 (DO)
     'fan_14': {
@@ -171,13 +191,15 @@ mechanisms = {
         'di_started': 'di_5_2',
     },
     'conveyer_6_1': {
-        'class': Engine,
+        'class': SensoredEngine,
         'human_name': 'Конвейер скребковый 6.1',
         'mb_cells_idx': 230,
         'do_start': 'do_24_2',
         'di_ready': 'di_5_3',
         'di_started': 'di_5_4',
         'ai_current': 'ai_31_7',
+        'di_podpor': 'di_33_21',
+        'di_speed': 'di_33_22',
     },
     'conveyer_1_8': {
         'class': Engine,
@@ -197,13 +219,15 @@ mechanisms = {
     },
     # А6 (DI) / А24 (DO)
     'conveyer_6_2': {
-        'class': Engine,
+        'class': SensoredEngine,
         'human_name': 'Конвейер скребковый 6.2',
         'mb_cells_idx': 260,
         'do_start': 'do_24_5',
         'di_ready': 'di_6_1',
         'di_started': 'di_6_2',
         'ai_current': 'ai_31_8',
+        'di_podpor': 'di_33_23',
+        'di_speed': 'di_33_24',
     },
     'conveyer_1_6': {
         'class': Engine,
@@ -255,50 +279,60 @@ mechanisms = {
         'di_started': 'di_7_6',
     },
     'conveyer_6_5': {
-        'class': Engine,
+        'class': SensoredEngine,
         'human_name': 'Конвейер скребковый 6.5',
         'mb_cells_idx': 330,
         'do_start': 'do_25_4',
         'di_ready': 'di_7_7',
         'di_started': 'di_7_8',
         'ai_current': 'ai_32_1',
+        'di_podpor': 'di_33_25',
+        'di_speed': 'di_33_26',
     },
     # А8 (DI) / А25 (DO)
     'conveyer_6_11': {
-        'class': Engine,
+        'class': SensoredEngine,
         'human_name': 'Конвейер скребковый 6.11',
         'mb_cells_idx': 340,
         'do_start': 'do_25_5',
         'di_ready': 'di_8_1',
         'di_started': 'di_8_2',
         'ai_current': 'ai_32_2',
+        'di_podpor': 'di_33_27',
+        'di_speed': 'di_33_28',
     },
     'conveyer_6_4': {
-        'class': Engine,
+        'class': SensoredEngine,
         'human_name': 'Конвейер скребковый 6.4',
         'mb_cells_idx': 350,
         'do_start': 'do_25_6',
         'di_ready': 'di_8_3',
         'di_started': 'di_8_4',
         'ai_current': 'ai_32_3',
+        'di_podpor': 'di_33_29',
+        'di_speed': 'di_33_30',
     },
     'conveyer_6_6': {
-        'class': Engine,
+        'class': SensoredEngine,
         'human_name': 'Конвейер скребковый 6.6',
         'mb_cells_idx': 360,
         'do_start': 'do_25_7',
         'di_ready': 'di_8_5',
         'di_started': 'di_8_6',
         'ai_current': 'ai_32_4',
+        'di_podpor': 'di_33_31',
+        'di_speed': 'di_33_32',
     },
     'conveyer_6_8': {
-        'class': Engine,
+        'class': SensoredEngine,
         'human_name': 'Конвейер скребковый 6.8',
         'mb_cells_idx': 370,
         'do_start': 'do_25_8',
         'di_ready': 'di_8_7',
         'di_started': 'di_8_8',
         'ai_current': 'ai_32_5',
+        'di_podpor': 'di_34_1',
+        'di_speed': 'di_34_2',
     },
     'sluice_16_3': {
         'class': Engine,
@@ -391,13 +425,15 @@ mechanisms = {
         'di_closed': 'di_13_3',
     },
     'conveyer_6_7': {
-        'class': Engine,
+        'class': SensoredEngine,
         'human_name': 'Конвейер скребковый 6.7',
         'mb_cells_idx': 530,
         'do_start': 'do_28_3',
         'di_ready': 'di_13_4',
         'di_started': 'di_13_5',
         'ai_current': 'ai_32_6',
+        'di_podpor': 'di_34_3',
+        'di_speed': 'di_34_4',
     },
     # --- Панель 4 ---
     # А14 (DI) / А29 (DO)
@@ -572,6 +608,8 @@ objects = {
         'm_do_30': 'DO_30',
         'm_ai_31': 'AI_31',
         'm_ai_32': 'AI_32',
+        'm_di_33': 'DI_33',
+        'm_di_34': 'DI_34',
         'children': {
             'aspiration': {
                 'class': Aspiration,

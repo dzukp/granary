@@ -47,6 +47,8 @@ class BaseM110Module(BaseOwenMx210):
 class OwenM110DiModule(BaseM110Module):
     """Дискретный ввод"""
 
+    STARTING_ADDRESS = 51
+
     def __init__(self, tags, serial, ip='', port=502, slave=1, timeout=0.05, **kwargs):
         self.name = kwargs.get('name') or self.name
         super().__init__(tags, serial, ip, port, slave, timeout, **kwargs)
@@ -60,7 +62,7 @@ class OwenM110DiModule(BaseM110Module):
         res = self.mb.execute(
             slave=self.slave,
             function_code=cst.READ_HOLDING_REGISTERS,
-            starting_address=51,
+            starting_address=self.STARTING_ADDRESS,
             quantity_of_x=self.quantity,
             data_format=self.data_format,
         )[0]
@@ -74,6 +76,10 @@ class OwenM110DiModule(BaseM110Module):
 
     def _value_to_str(self, value):
         return str(int(value)) if value is not None else '-'
+
+
+class OwenM110DiModule32(OwenM110DiModule):
+    STARTING_ADDRESS = 99
 
 
 class OwenM110AiModule(BaseM110Module):

@@ -37,6 +37,21 @@ for i in range(1, 20):
     tags['in'].update({f'di_{i}_{tag.addr}': tag for tag in module_tags})
 
 
+# А33/А34 — дискретные датчики аварий норий и скребковых конвейеров (по 32 входа)
+for i in (33, 34):
+    module_tags = [InTag(j) for j in range(1, 33)]
+    modules.append(
+        OwenM110DiModule(
+            serial=serial_source.serial,
+            slave=i,
+            timeout=0.1,
+            tags=module_tags,
+            name=f'DI_{i:02}',
+        ),
+    )
+    tags['in'].update({f'di_{i}_{tag.addr}': tag for tag in module_tags})
+
+
 for i in range(21, 31):
     module_tags = [OutTag(j) for j in range(1, 9)]
     modules.append(

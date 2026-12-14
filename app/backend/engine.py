@@ -14,16 +14,25 @@ class Engine(Mechanism, ModbusDataObject):
     FAULT = 4
     NOT_READY = 5
 
-    _save_attrs = ('timeout', 'disabled_di', 'warning_current_limit')
+    # Причины аварий базового привода
+    FAULT_NONE = 0
+    FAULT_START_TIMEOUT = 1
+    FAULT_STOP_TIMEOUT = 2
+    FAULT_RUNNING_LOST = 3
+
+    FAULT_TEXTS = {
+        FAULT_START_TIMEOUT: 'Авария запуска',
+        FAULT_STOP_TIMEOUT: 'Авария остановки',
+        FAULT_RUNNING_LOST: 'Авария работы',
+    }
+
+    _save_attrs = ('timeout', 'disabled_di')
 
     def __init__(self, name, parent):
         super().__init__(name, parent)
         self.do_start = OutChannel(False)
         self.di_started = InChannel(False)
         self.di_ready = InChannel(False)
-        self.ai_current = InChannel(0.0)
-        self.warning_current_limit = 10
-        self.hi_current = False
         self.disabled_di = False
         self.human_name = ''
         self.enabled = True
@@ -31,18 +40,9 @@ class Engine(Mechanism, ModbusDataObject):
         self.ton = Ton()
         self.timeout = 5.0
         self.mb_cells_idx = None
+        self.fault_cause = self.FAULT_NONE
 
     def process(self):
-        if self.ai_current.val > self.warning_current_limit and not self.hi_current:
-            self.hi_current = True
-            self.logger.warning(
-                f'{self.name}: high current {self.ai_current.val:.1f} > {self.warning_current_limit}'
-            )
-            self.warning(f'превышен лимит по току {self.ai_current.val:.1f}А')
-        elif self.ai_current.val <= self.warning_current_limit and self.hi_current:
-            self.hi_current = False
-            self.logger.info(f'{self.name}: normal current')
-            self.info('ток в норме')
         # Если нет сигнала готовности и DI не игнорируются - переходим в NOT_READY
         if not self.disabled_di and not self.di_ready.val:
             if self.state not in (self.FAULT, self.NOT_READY):
@@ -72,29 +72,14 @@ class Engine(Mechanism, ModbusDataObject):
                 if self.ton.process(not started, self.timeout):
                     # Таймаут истёк, а привод не запустился - авария
                     if not started:
-                        self._set_state(self.FAULT)
-                        self.logger.error(
-                            f'{self.name}: start timeout -> FAULT',
-                        )
-                        self.error('авария запуска')
+                        self._set_fault(self.FAULT_START_TIMEOUT)
                 elif started:
                     self._set_state(self.RUNNING)
                     self.logger.info(f'{self.name}: running')
                     self.info('запущен')
 
         elif self.state == self.RUNNING:
-            self.do_start.val = True
-            self.ton.process(False, self.timeout)
-            # Пропадание di_started во время работы - авария
-            if not self.disabled_di and not self.di_started.val:
-                self._set_state(self.FAULT)
-                self.logger.error(f'{self.name}: di_started lost -> FAULT')
-                self.error('авария работы')
-            elif not self.check_next_mechanisms():
-                self._set_state(self.STOPPING)
-                self.logger.warning(
-                    f'{self.name}: next mechanism not running -> STOPPING',
-                )
+            self._process_running()
 
         elif self.state == self.STOPPING:
             self.do_start.val = False
@@ -102,9 +87,7 @@ class Engine(Mechanism, ModbusDataObject):
             if self.ton.process(started, self.timeout):
                 # Таймаут истёк, а привод не остановился - авария
                 if started:
-                    self._set_state(self.FAULT)
-                    self.logger.error(f'{self.name}: stop timeout -> FAULT')
-                    self.error('авария остановки')
+                    self._set_fault(self.FAULT_STOP_TIMEOUT)
             elif not started:
                 self._set_state(self.STOPPED)
                 self.logger.info(f'{self.name}: stopped')
@@ -120,6 +103,18 @@ class Engine(Mechanism, ModbusDataObject):
 
         else:
             raise LogicException(f'{self.name}: invalid state: {self.state}')
+
+    def _process_running(self):
+        self.do_start.val = True
+        self.ton.process(False, self.timeout)
+        # Пропадание di_started во время работы - авария
+        if not self.disabled_di and not self.di_started.val:
+            self._set_fault(self.FAULT_RUNNING_LOST)
+        elif not self.check_next_mechanisms():
+            self._set_state(self.STOPPING)
+            self.logger.warning(
+                f'{self.name}: next mechanism not running -> STOPPING',
+            )
 
     def is_running(self):
         return self.state in (self.STARTING, self.RUNNING)
@@ -166,6 +161,7 @@ class Engine(Mechanism, ModbusDataObject):
 
     def reset(self):
         if self.state == self.FAULT:
+            self.fault_cause = self.FAULT_NONE
             self._set_state(self.STOPPED)
             self.logger.info(f'{self.name}: reset -> STOPPED')
             self.info('команда "Сброс аварии"')
@@ -190,11 +186,12 @@ class Engine(Mechanism, ModbusDataObject):
             self.save()
             self.logger.info(f'{self.name}: timeout set to {timeout_sec} s')
 
-    def set_warning_current_limit(self, limit: int):
-        if self.warning_current_limit != limit:
-            self.warning_current_limit = limit
-            self.save()
-            self.logger.info(f'{self.name}: warning limit set to {limit}')
+    def _set_fault(self, cause: int):
+        self.fault_cause = cause
+        self._set_state(self.FAULT)
+        text = self.FAULT_TEXTS.get(cause, 'авария')
+        self.logger.error(f'{self.name}: {text} -> FAULT')
+        self.error(text)
 
     def _set_state(self, state: int):
         if self.state != state:
@@ -220,7 +217,6 @@ class Engine(Mechanism, ModbusDataObject):
             if cmd & 0x0040:
                 self.disable()
             self.set_timeout(data[zero_addr + 1])
-            self.set_warning_current_limit(data[zero_addr + 5])
 
     def mb_output(self, start_addr):
         if self.mb_cells_idx is not None:
@@ -231,15 +227,123 @@ class Engine(Mechanism, ModbusDataObject):
                 + int(self.disabled_di) * (1 << 5)
                 + int(self.enabled) * (1 << 6)
                 + int(self.state == self.RUNNING) * (1 << 7)
-                + int(self.hi_current) * (1 << 8)
             )
             return {
                 self.mb_cells_idx + 0: 0,
                 self.mb_cells_idx + 1: int(self.timeout),
                 self.mb_cells_idx + 2: status,
                 self.mb_cells_idx + 3: self.state,
-                self.mb_cells_idx + 4: self.ai_current.val * 10,
-                self.mb_cells_idx + 5: int(self.warning_current_limit),
+                self.mb_cells_idx + 6: self.fault_cause,
             }
         else:
             return {}
+
+
+class SensoredEngine(Engine):
+    """Привод с датчиком тока и дискретными датчиками аварий
+    (подпор, контроль скорости, сход ленты вверху/внизу).
+
+    Используется для норий и скребковых конвейеров. Каналы датчиков
+    опциональны: проверяются только если привязаны (имя задано в конфиге).
+    """
+
+    # Причины аварий по дополнительным датчикам
+    FAULT_PODPOR = 4
+    FAULT_SPEED = 5
+    FAULT_BELT_TOP = 6
+    FAULT_BELT_BOTTOM = 7
+
+    FAULT_TEXTS = {
+        **Engine.FAULT_TEXTS,
+        FAULT_PODPOR: 'Подпор',
+        FAULT_SPEED: 'РДКС',
+        FAULT_BELT_TOP: 'Сход верх',
+        FAULT_BELT_BOTTOM: 'Сход низ',
+    }
+
+    # Задержка перед аварией «работа» при пропадании di_started.
+    # Даём время остальным сигналам (они могут припоздать) - do_start не снимаем.
+    LOST_DI_DELAY = 0.5
+
+    _save_attrs = Engine._save_attrs + ('warning_current_limit',)
+
+    def __init__(self, name, parent):
+        super().__init__(name, parent)
+        self.ai_current = InChannel(0.0)
+        self.warning_current_limit = 10
+        self.hi_current = False
+        self.di_podpor = InChannel(False)
+        self.di_speed = InChannel(False)
+        self.di_belt_top = InChannel(False)
+        self.di_belt_bottom = InChannel(False)
+        self.di_lost_ton = Ton()
+
+    def process(self):
+        self._check_current()
+        super().process()
+
+    def _process_running(self):
+        self.do_start.val = True
+        self.ton.process(False, self.timeout)
+        cause = self._check_sensors()
+        if cause is not None:
+            self._set_fault(cause)
+        elif not self.disabled_di and not self.di_started.val:
+            # di_started пропал: ждём LOST_DI_DELAY, не снимая do_start,
+            # чтобы успели прийти остальные сигналы
+            if self.di_lost_ton.process(True, self.LOST_DI_DELAY):
+                self._set_fault(self.FAULT_RUNNING_LOST)
+        else:
+            self.di_lost_ton.reset()
+            if not self.check_next_mechanisms():
+                self._set_state(self.STOPPING)
+                self.logger.warning(
+                    f'{self.name}: next mechanism not running -> STOPPING',
+                )
+
+    def _check_sensors(self):
+        if self.disabled_di:
+            return None
+        if self.di_podpor.name and self.di_podpor.val:
+            return self.FAULT_PODPOR
+        if self.di_speed.name and self.di_speed.val:
+            return self.FAULT_SPEED
+        if self.di_belt_top.name and self.di_belt_top.val:
+            return self.FAULT_BELT_TOP
+        if self.di_belt_bottom.name and self.di_belt_bottom.val:
+            return self.FAULT_BELT_BOTTOM
+        return None
+
+    def _check_current(self):
+        if not self.ai_current.name:
+            return
+        if self.ai_current.val > self.warning_current_limit and not self.hi_current:
+            self.hi_current = True
+            self.logger.warning(
+                f'{self.name}: high current {self.ai_current.val:.1f} > {self.warning_current_limit}'
+            )
+            self.warning(f'превышен лимит по току {self.ai_current.val:.1f}А')
+        elif self.ai_current.val <= self.warning_current_limit and self.hi_current:
+            self.hi_current = False
+            self.logger.info(f'{self.name}: normal current')
+            self.info('ток в норме')
+
+    def set_warning_current_limit(self, limit: int):
+        if self.warning_current_limit != limit:
+            self.warning_current_limit = limit
+            self.save()
+            self.logger.info(f'{self.name}: warning limit set to {limit}')
+
+    def mb_input(self, start_addr, data):
+        super().mb_input(start_addr, data)
+        if self.mb_cells_idx is not None:
+            zero_addr = self.mb_cells_idx - start_addr
+            self.set_warning_current_limit(data[zero_addr + 5])
+
+    def mb_output(self, start_addr):
+        out = super().mb_output(start_addr)
+        if self.mb_cells_idx is not None:
+            out[self.mb_cells_idx + 2] |= int(self.hi_current) * (1 << 8)
+            out[self.mb_cells_idx + 4] = self.ai_current.val * 10
+            out[self.mb_cells_idx + 5] = int(self.warning_current_limit)
+        return out
