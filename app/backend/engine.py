@@ -47,7 +47,7 @@ class Engine(Mechanism, ModbusDataObject):
     def process(self):
         # Если нет сигнала готовности и DI не игнорируются - переходим в NOT_READY
         if not self.disabled_di and not self.di_ready.val:
-            if self.state in (self.STARTING, self.RUNNING, self.STOPPING):
+            if self.state in (self.RUNNING,):
                 self._set_fault(self.FAULT_EMERGENCY_STOP)
             elif self.state not in (self.FAULT, self.NOT_READY):
                 self._set_state(self.NOT_READY)

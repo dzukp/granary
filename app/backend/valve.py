@@ -35,11 +35,11 @@ class Valve(Mechanism, ModbusDataObject):
     def process(self):
         # Если нет сигнала готовности и DI не игнорируются - переходим в NOT_READY
         if not self.disabled_di and not self.di_ready.val:
-            if self.state in (self.OPENING, self.CLOSING):
-                self._set_state(self.FAULT)
-                self.logger.error(f'{self.name}: аварийный стоп -> FAULT')
-                self.error('аварийный стоп')
-            elif self.state not in (self.FAULT, self.NOT_READY):
+            # if self.state in (self.OPENING, self.CLOSING):
+            #     self._set_state(self.FAULT)
+            #     self.logger.error(f'{self.name}: аварийный стоп -> FAULT')
+            #     self.error('аварийный стоп')
+            if self.state not in (self.FAULT, self.NOT_READY):
                 self._set_state(self.NOT_READY)
                 self.logger.warning(f'{self.name}: not ready')
                 self.error('не готов')
