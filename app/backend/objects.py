@@ -413,6 +413,39 @@ mechanisms = {
         'di_ready': 'di_12_7',
         'di_started': 'di_12_8',
     },
+    # --- Аспирация №2 и №3 (ШСД): DI А34, DO А35 ---
+    'sluice_2': {
+        'class': Engine,
+        'human_name': 'Шлюзовой затвор 2',
+        'mb_cells_idx': 610,
+        'do_start': 'do_35_1',
+        'di_ready': 'di_34_5',
+        'di_started': 'di_34_6',
+    },
+    'fan_2': {
+        'class': Engine,
+        'human_name': 'Вентилятор осевой 2',
+        'mb_cells_idx': 620,
+        'do_start': 'do_35_2',
+        'di_ready': 'di_34_7',
+        'di_started': 'di_34_8',
+    },
+    'sluice_3': {
+        'class': Engine,
+        'human_name': 'Шлюзовой затвор 3',
+        'mb_cells_idx': 630,
+        'do_start': 'do_35_3',
+        'di_ready': 'di_34_9',
+        'di_started': 'di_34_10',
+    },
+    'fan_3': {
+        'class': Engine,
+        'human_name': 'Вентилятор осевой 3',
+        'mb_cells_idx': 640,
+        'do_start': 'do_35_4',
+        'di_ready': 'di_34_11',
+        'di_started': 'di_34_12',
+    },
     # А13 (DI) / А28 (DO)
     'valve_8_10': {
         'class': Valve,
@@ -610,6 +643,7 @@ objects = {
         'm_ai_32': 'AI_32',
         'm_di_33': 'DI_33',
         'm_di_34': 'DI_34',
+        'm_do_35': 'DO_35',
         'children': {
             'aspiration': {
                 'class': Aspiration,
@@ -618,6 +652,22 @@ objects = {
                     **pop_mechanisms('sluice_16_3', 'fan_15_3'),
                 },
                 'human_name': 'Аспирация',
+            },
+            'aspiration_2': {
+                'class': Aspiration,
+                'mb_cells_idx': 30,
+                'children': {
+                    **pop_mechanisms('sluice_2', 'fan_2'),
+                },
+                'human_name': 'Аспирация 2',
+            },
+            'aspiration_3': {
+                'class': Aspiration,
+                'mb_cells_idx': 40,
+                'children': {
+                    **pop_mechanisms('sluice_3', 'fan_3'),
+                },
+                'human_name': 'Аспирация 3',
             },
             'general_system': {
                 'class': GeneralSystem,

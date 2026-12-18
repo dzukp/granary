@@ -111,7 +111,7 @@
                 <LabelProperties TextAlign="132"/>
             </MnemoObject>
             <MnemoObject Cursor="0" Comment="" Type="XMnemoRectangle" Name="Rectangle_315" ToolTip="" MnemoLayer="modules" Group="Group_TextLabel_314">
-                <Geometry rect.top="40" rect.bottom="1039" rect.left="2440" rect.right="2539"/>
+                <Geometry rect.top="40" rect.bottom="1069" rect.left="2440" rect.right="2539"/>
                 <StandartProperies Freeze="0">
                     <Palette SystemPalette="1"/>
                     <EventList/>
@@ -1340,7 +1340,7 @@
                 <LabelProperties TextAlign="132"/>
             </MnemoObject>
             <MnemoObject Cursor="0" Comment="" Type="XMnemoImage" Name="Image_40" ToolTip="" MnemoLayer="general">
-                <Geometry rect.top="1010" rect.bottom="1180" rect.left="2237" rect.right="2336"/>
+                <Geometry rect.top="1010" rect.bottom="1180" rect.left="2219" rect.right="2318"/>
                 <StandartProperies Freeze="0">
                     <Palette SystemPalette="1"/>
                     <EventList/>
@@ -1352,7 +1352,7 @@
             </MnemoObject>
             <MnemoObject Cursor="0" Comment="" Type="XMnemoShape" Name="m15_3_nosens" ToolTip="" MnemoLayer="general" Group="Group_m15_3_nosens">
                 <Conversion Type="1" Bit="5"/>
-                <Geometry rect.top="1036" rect.bottom="1055" rect.left="2416" rect.right="2435"/>
+                <Geometry rect.top="1036" rect.bottom="1055" rect.left="2398" rect.right="2417"/>
                 <StandartProperies Freeze="0">
                     <Palette SystemPalette="1"/>
                     <EventList/>
@@ -1369,7 +1369,7 @@
                 </States>
             </MnemoObject>
             <MnemoObject Cursor="1" Comment="" Type="XMnemoMultiState" Name="m15_3" ToolTip="" MnemoLayer="general" Group="Group_m15_3_nosens">
-                <Geometry rect.top="1025" rect.bottom="1111" rect.left="2347" rect.right="2408"/>
+                <Geometry rect.top="1025" rect.bottom="1111" rect.left="2329" rect.right="2390"/>
                 <StandartProperies Freeze="0">
                     <Palette SystemPalette="1"/>
                     <EventList>
@@ -1428,7 +1428,7 @@
                 </States>
             </MnemoObject>
             <MnemoObject Cursor="0" Comment="" Type="XMnemoTextLabel" Name="m15_3_lbl" ToolTip="" MnemoLayer="general" Group="Group_m15_3_nosens">
-                <Geometry rect.top="1065" rect.bottom="1088" rect.left="2412" rect.right="2441"/>
+                <Geometry rect.top="1065" rect.bottom="1088" rect.left="2394" rect.right="2423"/>
                 <StandartProperies Freeze="0">
                     <Palette SystemPalette="1"/>
                     <EventList/>
@@ -1443,7 +1443,7 @@
             </MnemoObject>
             <MnemoObject Cursor="0" Comment="" Type="XMnemoShape" Name="m16_3_nosens" ToolTip="" MnemoLayer="general" Group="Group_m16_3_nosens">
                 <Conversion Type="1" Bit="5"/>
-                <Geometry rect.top="946" rect.bottom="965" rect.left="2224" rect.right="2243"/>
+                <Geometry rect.top="946" rect.bottom="965" rect.left="2206" rect.right="2225"/>
                 <StandartProperies Freeze="0">
                     <Palette SystemPalette="1"/>
                     <EventList/>
@@ -1460,7 +1460,7 @@
                 </States>
             </MnemoObject>
             <MnemoObject Cursor="1" Comment="" Type="XMnemoMultiState" Name="m16_3" ToolTip="" MnemoLayer="general" Group="Group_m16_3_nosens">
-                <Geometry rect.top="915" rect.bottom="1019" rect.left="2252" rect.right="2313"/>
+                <Geometry rect.top="915" rect.bottom="1019" rect.left="2234" rect.right="2295"/>
                 <StandartProperies Freeze="0">
                     <Palette SystemPalette="1"/>
                     <EventList>
@@ -1519,7 +1519,7 @@
                 </States>
             </MnemoObject>
             <MnemoObject Cursor="0" Comment="" Type="XMnemoTextLabel" Name="m16_3_lbl" ToolTip="" MnemoLayer="general" Group="Group_m16_3_nosens">
-                <Geometry rect.top="975" rect.bottom="998" rect.left="2220" rect.right="2249"/>
+                <Geometry rect.top="975" rect.bottom="998" rect.left="2202" rect.right="2231"/>
                 <StandartProperies Freeze="0">
                     <Palette SystemPalette="1"/>
                     <EventList/>
@@ -1528,6 +1528,370 @@
                 </StandartProperies>
                 <HTML html="0"/>
                 <Text Angle="0" string="16.3" format=""/>
+                <Transparency Value="1"/>
+                <Font size="14" family="MS Shell Dlg 2" bold="0" underline="0" strikeOut="0" italic="0"/>
+                <LabelProperties TextAlign="132"/>
+            </MnemoObject>
+            <MnemoObject Cursor="0" Comment="" Type="XMnemoShape" Name="m_sluice_2_nosens" ToolTip="" MnemoLayer="general" Group="Group_m_sluice_2_nosens">
+                <Conversion Type="1" Bit="5"/>
+                <Geometry rect.top="1027" rect.bottom="1046" rect.left="26" rect.right="45"/>
+                <StandartProperies Freeze="0">
+                    <Palette SystemPalette="1"/>
+                    <EventList/>
+                    <ActionList/>
+                    <ListenersList/>
+                </StandartProperies>
+                <Color g="128" r="128" a="255" b="128"/>
+                <Properties StarFactor="0.5" BezierRadius="0" Brush="0" ShapeType="Star" VertexCount="3" FirstPointAngle="270" PenWidth="1">
+                    <PenColor g="0" r="0" a="255" b="0"/>
+                </Properties>
+                <States>
+                    <State g="128" r="128" a="255" b="128"/>
+                    <State g="170" r="255" a="255" b="0"/>
+                </States>
+            </MnemoObject>
+            <MnemoObject Cursor="1" Comment="" Type="XMnemoMultiState" Name="m_sluice_2" ToolTip="" MnemoLayer="general" Group="Group_m_sluice_2_nosens">
+                <Geometry rect.top="996" rect.bottom="1100" rect.left="54" rect.right="115"/>
+                <StandartProperies Freeze="0">
+                    <Palette SystemPalette="1"/>
+                    <EventList>
+                        <Event Name="OnMousePress">
+                            <Expanded Value="1"/>
+                            <Confirm>
+                                <Action Name="Confirm">
+                                    <Expanded Value="0"/>
+                                    <Property Name="Confirm">
+                                        <Data Value="false"/>
+                                    </Property>
+                                    <Property Name="Title">
+                                        <Data Value="STA-SCADA"/>
+                                    </Property>
+                                    <Property Name="Message">
+                                        <Data Value="Perform a task ?"/>
+                                    </Property>
+                                </Action>
+                            </Confirm>
+                            <Action Name="Execute script">
+                                <Expanded Value="1"/>
+                                <Property Name="Script">
+                                    <Data Value=""/>
+                                    <UserData>
+                                        <ExecScript Value="mechanisms">
+                                            <Function Name="showDlg"/>
+                                            <ListArgument>
+                                                <Argument Type="String" Value="m_sluice_2"/>
+                                            </ListArgument>
+                                        </ExecScript>
+                                    </UserData>
+                                </Property>
+                            </Action>
+                            <Action Name="Jump to screen">
+                                <Expanded Value="1"/>
+                                <Property Name="Screen">
+                                    <Data Value=""/>
+                                    <UserData>
+                                        <Object Type="Screen" Value="engine_dlg"/>
+                                    </UserData>
+                                </Property>
+                            </Action>
+                        </Event>
+                    </EventList>
+                    <ActionList/>
+                    <ListenersList/>
+                </StandartProperies>
+                <Transparency Value="1"/>
+                <States>
+                    <State Bitmap_collection="scheme" Name="ШЗ 16.3.svg"/>
+                    <State Bitmap_collection="scheme" Name="16.3_darkcyan.svg"/>
+                    <State Bitmap_collection="scheme" Name="16.3_darkgreen.svg"/>
+                    <State Bitmap_collection="scheme" Name="16.3_darkcyan.svg"/>
+                    <State Bitmap_collection="scheme" Name="16.3_darkred.svg"/>
+                    <State Bitmap_collection="scheme" Name="16.3_darkyellow.svg"/>
+                </States>
+            </MnemoObject>
+            <MnemoObject Cursor="0" Comment="" Type="XMnemoTextLabel" Name="m_sluice_2_lbl" ToolTip="" MnemoLayer="general" Group="Group_m_sluice_2_nosens">
+                <Geometry rect.top="1056" rect.bottom="1079" rect.left="22" rect.right="51"/>
+                <StandartProperies Freeze="0">
+                    <Palette SystemPalette="1"/>
+                    <EventList/>
+                    <ActionList/>
+                    <ListenersList/>
+                </StandartProperies>
+                <HTML html="0"/>
+                <Text Angle="0" string="2" format=""/>
+                <Transparency Value="1"/>
+                <Font size="14" family="MS Shell Dlg 2" bold="0" underline="0" strikeOut="0" italic="0"/>
+                <LabelProperties TextAlign="132"/>
+            </MnemoObject>
+            <MnemoObject Cursor="0" Comment="" Type="XMnemoShape" Name="m_fan_2_nosens" ToolTip="" MnemoLayer="general" Group="Group_m_fan_2_nosens">
+                <Conversion Type="1" Bit="5"/>
+                <Geometry rect.top="1084" rect.bottom="1103" rect.left="184" rect.right="203"/>
+                <StandartProperies Freeze="0">
+                    <Palette SystemPalette="1"/>
+                    <EventList/>
+                    <ActionList/>
+                    <ListenersList/>
+                </StandartProperies>
+                <Color g="128" r="128" a="255" b="128"/>
+                <Properties StarFactor="0.5" BezierRadius="0" Brush="0" ShapeType="Star" VertexCount="3" FirstPointAngle="270" PenWidth="1">
+                    <PenColor g="0" r="0" a="255" b="0"/>
+                </Properties>
+                <States>
+                    <State g="128" r="128" a="255" b="128"/>
+                    <State g="170" r="255" a="255" b="0"/>
+                </States>
+            </MnemoObject>
+            <MnemoObject Cursor="1" Comment="" Type="XMnemoMultiState" Name="m_fan_2" ToolTip="" MnemoLayer="general" Group="Group_m_fan_2_nosens">
+                <Geometry rect.top="1073" rect.bottom="1159" rect.left="115" rect.right="176"/>
+                <StandartProperies Freeze="0">
+                    <Palette SystemPalette="1"/>
+                    <EventList>
+                        <Event Name="OnMousePress">
+                            <Expanded Value="1"/>
+                            <Confirm>
+                                <Action Name="Confirm">
+                                    <Expanded Value="0"/>
+                                    <Property Name="Confirm">
+                                        <Data Value="false"/>
+                                    </Property>
+                                    <Property Name="Title">
+                                        <Data Value="STA-SCADA"/>
+                                    </Property>
+                                    <Property Name="Message">
+                                        <Data Value="Perform a task ?"/>
+                                    </Property>
+                                </Action>
+                            </Confirm>
+                            <Action Name="Execute script">
+                                <Expanded Value="1"/>
+                                <Property Name="Script">
+                                    <Data Value=""/>
+                                    <UserData>
+                                        <ExecScript Value="mechanisms">
+                                            <Function Name="showDlg"/>
+                                            <ListArgument>
+                                                <Argument Type="String" Value="m_fan_2"/>
+                                            </ListArgument>
+                                        </ExecScript>
+                                    </UserData>
+                                </Property>
+                            </Action>
+                            <Action Name="Jump to screen">
+                                <Expanded Value="1"/>
+                                <Property Name="Screen">
+                                    <Data Value=""/>
+                                    <UserData>
+                                        <Object Type="Screen" Value="engine_dlg"/>
+                                    </UserData>
+                                </Property>
+                            </Action>
+                        </Event>
+                    </EventList>
+                    <ActionList/>
+                    <ListenersList/>
+                </StandartProperies>
+                <Transparency Value="1"/>
+                <States>
+                    <State Bitmap_collection="scheme" Name="15.3.svg"/>
+                    <State Bitmap_collection="scheme" Name="15.3_darkcyan.svg"/>
+                    <State Bitmap_collection="scheme" Name="15.3_darkgreen.svg"/>
+                    <State Bitmap_collection="scheme" Name="15.3_darkcyan.svg"/>
+                    <State Bitmap_collection="scheme" Name="15.3_darkred.svg"/>
+                    <State Bitmap_collection="scheme" Name="15.3_darkyellow.svg"/>
+                </States>
+            </MnemoObject>
+            <MnemoObject Cursor="0" Comment="" Type="XMnemoTextLabel" Name="m_fan_2_lbl" ToolTip="" MnemoLayer="general" Group="Group_m_fan_2_nosens">
+                <Geometry rect.top="1113" rect.bottom="1136" rect.left="180" rect.right="209"/>
+                <StandartProperies Freeze="0">
+                    <Palette SystemPalette="1"/>
+                    <EventList/>
+                    <ActionList/>
+                    <ListenersList/>
+                </StandartProperies>
+                <HTML html="0"/>
+                <Text Angle="0" string="2" format=""/>
+                <Transparency Value="1"/>
+                <Font size="14" family="MS Shell Dlg 2" bold="0" underline="0" strikeOut="0" italic="0"/>
+                <LabelProperties TextAlign="132"/>
+            </MnemoObject>
+            <MnemoObject Cursor="0" Comment="" Type="XMnemoShape" Name="m_sluice_3_nosens" ToolTip="" MnemoLayer="general" Group="Group_m_sluice_3_nosens">
+                <Conversion Type="1" Bit="5"/>
+                <Geometry rect.top="1065" rect.bottom="1084" rect.left="1131" rect.right="1150"/>
+                <StandartProperies Freeze="0">
+                    <Palette SystemPalette="1"/>
+                    <EventList/>
+                    <ActionList/>
+                    <ListenersList/>
+                </StandartProperies>
+                <Color g="128" r="128" a="255" b="128"/>
+                <Properties StarFactor="0.5" BezierRadius="0" Brush="0" ShapeType="Star" VertexCount="3" FirstPointAngle="270" PenWidth="1">
+                    <PenColor g="0" r="0" a="255" b="0"/>
+                </Properties>
+                <States>
+                    <State g="128" r="128" a="255" b="128"/>
+                    <State g="170" r="255" a="255" b="0"/>
+                </States>
+            </MnemoObject>
+            <MnemoObject Cursor="1" Comment="" Type="XMnemoMultiState" Name="m_sluice_3" ToolTip="" MnemoLayer="general" Group="Group_m_sluice_3_nosens">
+                <Geometry rect.top="1034" rect.bottom="1138" rect.left="1159" rect.right="1220"/>
+                <StandartProperies Freeze="0">
+                    <Palette SystemPalette="1"/>
+                    <EventList>
+                        <Event Name="OnMousePress">
+                            <Expanded Value="1"/>
+                            <Confirm>
+                                <Action Name="Confirm">
+                                    <Expanded Value="0"/>
+                                    <Property Name="Confirm">
+                                        <Data Value="false"/>
+                                    </Property>
+                                    <Property Name="Title">
+                                        <Data Value="STA-SCADA"/>
+                                    </Property>
+                                    <Property Name="Message">
+                                        <Data Value="Perform a task ?"/>
+                                    </Property>
+                                </Action>
+                            </Confirm>
+                            <Action Name="Execute script">
+                                <Expanded Value="1"/>
+                                <Property Name="Script">
+                                    <Data Value=""/>
+                                    <UserData>
+                                        <ExecScript Value="mechanisms">
+                                            <Function Name="showDlg"/>
+                                            <ListArgument>
+                                                <Argument Type="String" Value="m_sluice_3"/>
+                                            </ListArgument>
+                                        </ExecScript>
+                                    </UserData>
+                                </Property>
+                            </Action>
+                            <Action Name="Jump to screen">
+                                <Expanded Value="1"/>
+                                <Property Name="Screen">
+                                    <Data Value=""/>
+                                    <UserData>
+                                        <Object Type="Screen" Value="engine_dlg"/>
+                                    </UserData>
+                                </Property>
+                            </Action>
+                        </Event>
+                    </EventList>
+                    <ActionList/>
+                    <ListenersList/>
+                </StandartProperies>
+                <Transparency Value="1"/>
+                <States>
+                    <State Bitmap_collection="scheme" Name="ШЗ 16.3.svg"/>
+                    <State Bitmap_collection="scheme" Name="16.3_darkcyan.svg"/>
+                    <State Bitmap_collection="scheme" Name="16.3_darkgreen.svg"/>
+                    <State Bitmap_collection="scheme" Name="16.3_darkcyan.svg"/>
+                    <State Bitmap_collection="scheme" Name="16.3_darkred.svg"/>
+                    <State Bitmap_collection="scheme" Name="16.3_darkyellow.svg"/>
+                </States>
+            </MnemoObject>
+            <MnemoObject Cursor="0" Comment="" Type="XMnemoTextLabel" Name="m_sluice_3_lbl" ToolTip="" MnemoLayer="general" Group="Group_m_sluice_3_nosens">
+                <Geometry rect.top="1094" rect.bottom="1117" rect.left="1127" rect.right="1156"/>
+                <StandartProperies Freeze="0">
+                    <Palette SystemPalette="1"/>
+                    <EventList/>
+                    <ActionList/>
+                    <ListenersList/>
+                </StandartProperies>
+                <HTML html="0"/>
+                <Text Angle="0" string="3" format=""/>
+                <Transparency Value="1"/>
+                <Font size="14" family="MS Shell Dlg 2" bold="0" underline="0" strikeOut="0" italic="0"/>
+                <LabelProperties TextAlign="132"/>
+            </MnemoObject>
+            <MnemoObject Cursor="0" Comment="" Type="XMnemoShape" Name="m_fan_3_nosens" ToolTip="" MnemoLayer="general" Group="Group_m_fan_3_nosens">
+                <Conversion Type="1" Bit="5"/>
+                <Geometry rect.top="1137" rect.bottom="1156" rect.left="1292" rect.right="1311"/>
+                <StandartProperies Freeze="0">
+                    <Palette SystemPalette="1"/>
+                    <EventList/>
+                    <ActionList/>
+                    <ListenersList/>
+                </StandartProperies>
+                <Color g="128" r="128" a="255" b="128"/>
+                <Properties StarFactor="0.5" BezierRadius="0" Brush="0" ShapeType="Star" VertexCount="3" FirstPointAngle="270" PenWidth="1">
+                    <PenColor g="0" r="0" a="255" b="0"/>
+                </Properties>
+                <States>
+                    <State g="128" r="128" a="255" b="128"/>
+                    <State g="170" r="255" a="255" b="0"/>
+                </States>
+            </MnemoObject>
+            <MnemoObject Cursor="1" Comment="" Type="XMnemoMultiState" Name="m_fan_3" ToolTip="" MnemoLayer="general" Group="Group_m_fan_3_nosens">
+                <Geometry rect.top="1126" rect.bottom="1212" rect.left="1223" rect.right="1284"/>
+                <StandartProperies Freeze="0">
+                    <Palette SystemPalette="1"/>
+                    <EventList>
+                        <Event Name="OnMousePress">
+                            <Expanded Value="1"/>
+                            <Confirm>
+                                <Action Name="Confirm">
+                                    <Expanded Value="0"/>
+                                    <Property Name="Confirm">
+                                        <Data Value="false"/>
+                                    </Property>
+                                    <Property Name="Title">
+                                        <Data Value="STA-SCADA"/>
+                                    </Property>
+                                    <Property Name="Message">
+                                        <Data Value="Perform a task ?"/>
+                                    </Property>
+                                </Action>
+                            </Confirm>
+                            <Action Name="Execute script">
+                                <Expanded Value="1"/>
+                                <Property Name="Script">
+                                    <Data Value=""/>
+                                    <UserData>
+                                        <ExecScript Value="mechanisms">
+                                            <Function Name="showDlg"/>
+                                            <ListArgument>
+                                                <Argument Type="String" Value="m_fan_3"/>
+                                            </ListArgument>
+                                        </ExecScript>
+                                    </UserData>
+                                </Property>
+                            </Action>
+                            <Action Name="Jump to screen">
+                                <Expanded Value="1"/>
+                                <Property Name="Screen">
+                                    <Data Value=""/>
+                                    <UserData>
+                                        <Object Type="Screen" Value="engine_dlg"/>
+                                    </UserData>
+                                </Property>
+                            </Action>
+                        </Event>
+                    </EventList>
+                    <ActionList/>
+                    <ListenersList/>
+                </StandartProperies>
+                <Transparency Value="1"/>
+                <States>
+                    <State Bitmap_collection="scheme" Name="15.3.svg"/>
+                    <State Bitmap_collection="scheme" Name="15.3_darkcyan.svg"/>
+                    <State Bitmap_collection="scheme" Name="15.3_darkgreen.svg"/>
+                    <State Bitmap_collection="scheme" Name="15.3_darkcyan.svg"/>
+                    <State Bitmap_collection="scheme" Name="15.3_darkred.svg"/>
+                    <State Bitmap_collection="scheme" Name="15.3_darkyellow.svg"/>
+                </States>
+            </MnemoObject>
+            <MnemoObject Cursor="0" Comment="" Type="XMnemoTextLabel" Name="m_fan_3_lbl" ToolTip="" MnemoLayer="general" Group="Group_m_fan_3_nosens">
+                <Geometry rect.top="1166" rect.bottom="1189" rect.left="1288" rect.right="1317"/>
+                <StandartProperies Freeze="0">
+                    <Palette SystemPalette="1"/>
+                    <EventList/>
+                    <ActionList/>
+                    <ListenersList/>
+                </StandartProperies>
+                <HTML html="0"/>
+                <Text Angle="0" string="3" format=""/>
                 <Transparency Value="1"/>
                 <Font size="14" family="MS Shell Dlg 2" bold="0" underline="0" strikeOut="0" italic="0"/>
                 <LabelProperties TextAlign="132"/>
@@ -5581,7 +5945,7 @@
                 <States/>
             </MnemoObject>
             <MnemoObject Width="0" Cursor="0" EndTipStyle="1" Comment="" Type="XMnemoLine" Name="Line_225" ToolTip="" MnemoLayer="arrow" Style="1">
-                <Geometry rect.top="938" rect.bottom="938" rect.left="2057" rect.right="2251"/>
+                <Geometry rect.top="938" rect.bottom="938" rect.left="2051" rect.right="2233"/>
                 <StandartProperies Freeze="0">
                     <Palette SystemPalette="1"/>
                     <EventList/>
@@ -5590,12 +5954,12 @@
                 </StandartProperies>
                 <Color g="0" r="0" a="255" b="0"/>
                 <Points>
-                    <Point x="2057" y="938"/>
-                    <Point x="2251" y="938"/>
+                    <Point x="2051" y="938"/>
+                    <Point x="2233" y="938"/>
                 </Points>
             </MnemoObject>
             <MnemoObject Width="0" Cursor="0" EndTipStyle="1" Comment="" Type="XMnemoLine" Name="Line_226" ToolTip="" MnemoLayer="arrow" Style="1">
-                <Geometry rect.top="921" rect.bottom="1098" rect.left="2313" rect.right="2347"/>
+                <Geometry rect.top="921" rect.bottom="1098" rect.left="2295" rect.right="2329"/>
                 <StandartProperies Freeze="0">
                     <Palette SystemPalette="1"/>
                     <EventList/>
@@ -5604,9 +5968,9 @@
                 </StandartProperies>
                 <Color g="0" r="0" a="255" b="0"/>
                 <Points>
-                    <Point x="2313" y="921"/>
-                    <Point x="2347" y="921"/>
-                    <Point x="2347" y="1098"/>
+                    <Point x="2295" y="921"/>
+                    <Point x="2329" y="921"/>
+                    <Point x="2329" y="1098"/>
                 </Points>
             </MnemoObject>
             <MnemoObject Cursor="0" Comment="" Type="XMnemoShape" Name="sens_up_11_5" ToolTip="" MnemoLayer="arrow" Group="Group_silo_11_5">
@@ -7984,7 +8348,7 @@
                 </States>
             </MnemoObject>
             <MnemoObject Cursor="0" Comment="" Type="XMnemoTextLabel" Name="TextLabel_317" ToolTip="" MnemoLayer="general">
-                <Geometry rect.top="1200" rect.bottom="1247" rect.left="940" rect.right="1618"/>
+                <Geometry rect.top="1163" rect.bottom="1210" rect.left="1394" rect.right="2072"/>
                 <StandartProperies Freeze="0">
                     <Palette SystemPalette="0">
                         <Active>
@@ -8298,6 +8662,60 @@
                     <State g="128" r="128" a="255" b="128"/>
                 </States>
             </MnemoObject>
+            <MnemoObject Cursor="0" Comment="" Type="XMnemoTextLabel" Name="m_do_35_label" ToolTip="" MnemoLayer="general" Group="Group_TextLabel_314">
+                <Geometry rect.top="1040" rect.bottom="1059" rect.left="2480" rect.right="2499"/>
+                <StandartProperies Freeze="0">
+                    <Palette SystemPalette="1"/>
+                    <EventList/>
+                    <ActionList/>
+                    <ListenersList/>
+                </StandartProperies>
+                <HTML html="0"/>
+                <Text Angle="0" string="A35" format=""/>
+                <Transparency Value="1"/>
+                <Font size="12" family="MS Shell Dlg 2" bold="0" underline="0" strikeOut="0" italic="0"/>
+                <LabelProperties TextAlign="132"/>
+            </MnemoObject>
+            <MnemoObject Cursor="0" Comment="" Type="XMnemoRectangle" Name="m_do_35" ToolTip="" MnemoLayer="general" Group="Group_TextLabel_314">
+                <Conversion Type="1" Bit="1"/>
+                <Geometry rect.top="1040" rect.bottom="1059" rect.left="2510" rect.right="2529"/>
+                <StandartProperies Freeze="0">
+                    <Palette SystemPalette="1"/>
+                    <EventList/>
+                    <ActionList/>
+                    <ListenersList/>
+                </StandartProperies>
+                <Color g="255" r="255" a="255" b="255"/>
+                <RectangleProperties Rounded="0" Brush="0" PenWidth="1" Frame="0">
+                    <PenColor g="0" r="0" a="255" b="0"/>
+                </RectangleProperties>
+                <States>
+                    <State g="0" r="128" a="255" b="0"/>
+                    <State g="128" r="128" a="255" b="128"/>
+                </States>
+            </MnemoObject>
+            <MnemoObject Cursor="0" Comment="" Type="XMnemoImage" Name="Image_371" ToolTip="" MnemoLayer="general">
+                <Geometry rect.top="1097" rect.bottom="1216" rect.left="54" rect.right="113"/>
+                <StandartProperies Freeze="0">
+                    <Palette SystemPalette="1"/>
+                    <EventList/>
+                    <ActionList/>
+                    <ListenersList/>
+                </StandartProperies>
+                <Transparency Value="1"/>
+                <Image_file Bitmap_collection="scheme" Name="Б 17.3.svg"/>
+            </MnemoObject>
+            <MnemoObject Cursor="0" Comment="" Type="XMnemoImage" Name="Image_372" ToolTip="" MnemoLayer="general">
+                <Geometry rect.top="1134" rect.bottom="1253" rect.left="1158" rect.right="1217"/>
+                <StandartProperies Freeze="0">
+                    <Palette SystemPalette="1"/>
+                    <EventList/>
+                    <ActionList/>
+                    <ListenersList/>
+                </StandartProperies>
+                <Transparency Value="1"/>
+                <Image_file Bitmap_collection="scheme" Name="Б 17.3.svg"/>
+            </MnemoObject>
         </MnemoScreen>
         <MnemoScreen FullName="engine_dlg">
             <Properties>
@@ -8378,7 +8796,7 @@
                     <ActionList/>
                     <ListenersList/>
                 </StandartProperies>
-                <Text string="Пуск"/>
+                <Text string=""/>
                 <Font size="8" family="MS Shell Dlg 2" bold="0" underline="0" strikeOut="0" italic="0"/>
                 <IconSizeElem AutoIconResize="1"/>
             </MnemoObject>
@@ -8439,7 +8857,7 @@
                     <ActionList/>
                     <ListenersList/>
                 </StandartProperies>
-                <Text string="Стоп"/>
+                <Text string=""/>
                 <Font size="8" family="MS Shell Dlg 2" bold="0" underline="0" strikeOut="0" italic="0"/>
                 <IconSizeElem IconHeight="16" IconWidth="16" AutoIconResize="0"/>
             </MnemoObject>
@@ -10250,6 +10668,7 @@
                 <Tag Active="1" DataFormat="UInt16" Comment="" Marker="0" Type="Output register" Sense="Stable" Name="top_modules_3" Units="....." Location="9" IsReadTag="0">
                     <ListenersList>
                         <Listener Path="main" Type="XMnemoRectangle" Name="m_di_34"/>
+                        <Listener Path="main" Type="XMnemoRectangle" Name="m_do_35"/>
                     </ListenersList>
                     <FilterList/>
                 </Tag>
@@ -10608,15 +11027,11 @@
                     <FilterList/>
                 </Tag>
                 <Tag Active="1" DataFormat="UInt16" Comment="" Marker="0" Type="Output register" Sense="Stable" Name="m3_5_cmd" Units="....." Location="91" IsReadTag="0">
-                    <ListenersList>
-                        <Listener Path="GlobalVariable\" Type="GlobalVariable" Name="dlg_cmd"/>
-                    </ListenersList>
+                    <ListenersList/>
                     <FilterList/>
                 </Tag>
                 <Tag Active="1" Comment="" Marker="0" Type="Output register" Sense="Stable" Name="m3_5_timeout" Units="....." Location="92" IsReadTag="0">
-                    <ListenersList>
-                        <Listener Path="GlobalVariable\" Type="GlobalVariable" Name="dlg_timeout"/>
-                    </ListenersList>
+                    <ListenersList/>
                     <FilterList/>
                 </Tag>
                 <Tag Active="1" DataFormat="UInt16" Comment="" Marker="0" Type="Output register" Sense="Stable" Name="m3_5_status" Units="....." Location="93" IsReadTag="0">
@@ -10625,14 +11040,12 @@
                         <Listener Path="main" Type="XMnemoLine" Name="arrow_m3_5_m8_12"/>
                         <Listener Path="main" Type="XMnemoLine" Name="arrow_m3_5_m8_13"/>
                         <Listener Path="main" Type="XMnemoRectangle" Name="m3_5_current_bottom"/>
-                        <Listener Path="GlobalVariable\" Type="GlobalVariable" Name="dlg_status"/>
                     </ListenersList>
                     <FilterList/>
                 </Tag>
                 <Tag Active="1" Comment="" Marker="0" Type="Output register" Sense="Stable" Name="m3_5_state" Units="....." Location="94" IsReadTag="0">
                     <ListenersList>
                         <Listener Path="main" Type="XMnemoMultiState" Name="m3_5"/>
-                        <Listener Path="GlobalVariable\" Type="GlobalVariable" Name="dlg_state"/>
                     </ListenersList>
                     <FilterList/>
                 </Tag>
@@ -10647,15 +11060,11 @@
                     </FilterList>
                 </Tag>
                 <Tag Active="1" Comment="" Marker="0" Type="Output register" Sense="Stable" Name="m3_5_warning_current_limit" Units="....." Location="96" IsReadTag="0">
-                    <ListenersList>
-                        <Listener Path="GlobalVariable\" Type="GlobalVariable" Name="dlg_warning_current_limit"/>
-                    </ListenersList>
+                    <ListenersList/>
                     <FilterList/>
                 </Tag>
                 <Tag Active="1" DataFormat="UInt16" Comment="" Marker="0" Type="Output register" Sense="Stable" Name="m3_5_fault_cause" Units="....." Location="97" IsReadTag="0">
-                    <ListenersList>
-                        <Listener Path="GlobalVariable\" Type="GlobalVariable" Name="dlg_error_code"/>
-                    </ListenersList>
+                    <ListenersList/>
                     <FilterList/>
                 </Tag>
                 <Tag Active="1" Comment="" Marker="0" Type="Output register" Sense="Stable" Name="hr_98" Units="....." Location="98" IsReadTag="0">
@@ -13038,6 +13447,170 @@
                     <ListenersList/>
                     <FilterList/>
                 </Tag>
+                <Tag Active="1" DataFormat="UInt16" Comment="" Marker="0" Type="Output register" Sense="Stable" Name="m_sluice_2_cmd" Units="....." Location="611" IsReadTag="0">
+                    <ListenersList/>
+                    <FilterList/>
+                </Tag>
+                <Tag Active="1" Comment="" Marker="0" Type="Output register" Sense="Stable" Name="m_sluice_2_timeout" Units="....." Location="612" IsReadTag="0">
+                    <ListenersList/>
+                    <FilterList/>
+                </Tag>
+                <Tag Active="1" DataFormat="UInt16" Comment="" Marker="0" Type="Output register" Sense="Stable" Name="m_sluice_2_status" Units="....." Location="613" IsReadTag="0">
+                    <ListenersList>
+                        <Listener Path="main" Type="XMnemoShape" Name="m_sluice_2_nosens"/>
+                    </ListenersList>
+                    <FilterList/>
+                </Tag>
+                <Tag Active="1" Comment="" Marker="0" Type="Output register" Sense="Stable" Name="m_sluice_2_state" Units="....." Location="614" IsReadTag="0">
+                    <ListenersList>
+                        <Listener Path="main" Type="XMnemoMultiState" Name="m_sluice_2"/>
+                    </ListenersList>
+                    <FilterList/>
+                </Tag>
+                <Tag Active="1" Comment="" Marker="0" Type="Output register" Sense="Stable" Name="hr_615" Units="....." Location="615" IsReadTag="0">
+                    <ListenersList/>
+                    <FilterList/>
+                </Tag>
+                <Tag Active="1" Comment="" Marker="0" Type="Output register" Sense="Stable" Name="hr_616" Units="....." Location="616" IsReadTag="0">
+                    <ListenersList/>
+                    <FilterList/>
+                </Tag>
+                <Tag Active="1" Comment="" Marker="0" Type="Output register" Sense="Stable" Name="hr_617" Units="....." Location="617" IsReadTag="0">
+                    <ListenersList/>
+                    <FilterList/>
+                </Tag>
+                <Tag Active="1" Comment="" Marker="0" Type="Output register" Sense="Stable" Name="hr_618" Units="....." Location="618" IsReadTag="0">
+                    <ListenersList/>
+                    <FilterList/>
+                </Tag>
+                <Tag Active="1" Comment="" Marker="0" Type="Output register" Sense="Stable" Name="hr_619" Units="....." Location="619" IsReadTag="0">
+                    <ListenersList/>
+                    <FilterList/>
+                </Tag>
+                <Tag Active="1" Comment="" Marker="0" Type="Output register" Sense="Stable" Name="hr_620" Units="....." Location="620" IsReadTag="0">
+                    <ListenersList/>
+                    <FilterList/>
+                </Tag>
+                <Tag Active="1" DataFormat="UInt16" Comment="" Marker="0" Type="Output register" Sense="Stable" Name="m_fan_2_cmd" Units="....." Location="621" IsReadTag="0">
+                    <ListenersList/>
+                    <FilterList/>
+                </Tag>
+                <Tag Active="1" Comment="" Marker="0" Type="Output register" Sense="Stable" Name="m_fan_2_timeout" Units="....." Location="622" IsReadTag="0">
+                    <ListenersList/>
+                    <FilterList/>
+                </Tag>
+                <Tag Active="1" DataFormat="UInt16" Comment="" Marker="0" Type="Output register" Sense="Stable" Name="m_fan_2_status" Units="....." Location="623" IsReadTag="0">
+                    <ListenersList>
+                        <Listener Path="main" Type="XMnemoShape" Name="m_fan_2_nosens"/>
+                    </ListenersList>
+                    <FilterList/>
+                </Tag>
+                <Tag Active="1" Comment="" Marker="0" Type="Output register" Sense="Stable" Name="m_fan_2_state" Units="....." Location="624" IsReadTag="0">
+                    <ListenersList>
+                        <Listener Path="main" Type="XMnemoMultiState" Name="m_fan_2"/>
+                    </ListenersList>
+                    <FilterList/>
+                </Tag>
+                <Tag Active="1" Comment="" Marker="0" Type="Output register" Sense="Stable" Name="hr_625" Units="....." Location="625" IsReadTag="0">
+                    <ListenersList/>
+                    <FilterList/>
+                </Tag>
+                <Tag Active="1" Comment="" Marker="0" Type="Output register" Sense="Stable" Name="hr_626" Units="....." Location="626" IsReadTag="0">
+                    <ListenersList/>
+                    <FilterList/>
+                </Tag>
+                <Tag Active="1" Comment="" Marker="0" Type="Output register" Sense="Stable" Name="hr_627" Units="....." Location="627" IsReadTag="0">
+                    <ListenersList/>
+                    <FilterList/>
+                </Tag>
+                <Tag Active="1" Comment="" Marker="0" Type="Output register" Sense="Stable" Name="hr_628" Units="....." Location="628" IsReadTag="0">
+                    <ListenersList/>
+                    <FilterList/>
+                </Tag>
+                <Tag Active="1" Comment="" Marker="0" Type="Output register" Sense="Stable" Name="hr_629" Units="....." Location="629" IsReadTag="0">
+                    <ListenersList/>
+                    <FilterList/>
+                </Tag>
+                <Tag Active="1" Comment="" Marker="0" Type="Output register" Sense="Stable" Name="hr_630" Units="....." Location="630" IsReadTag="0">
+                    <ListenersList/>
+                    <FilterList/>
+                </Tag>
+                <Tag Active="1" DataFormat="UInt16" Comment="" Marker="0" Type="Output register" Sense="Stable" Name="m_sluice_3_cmd" Units="....." Location="631" IsReadTag="0">
+                    <ListenersList/>
+                    <FilterList/>
+                </Tag>
+                <Tag Active="1" Comment="" Marker="0" Type="Output register" Sense="Stable" Name="m_sluice_3_timeout" Units="....." Location="632" IsReadTag="0">
+                    <ListenersList/>
+                    <FilterList/>
+                </Tag>
+                <Tag Active="1" DataFormat="UInt16" Comment="" Marker="0" Type="Output register" Sense="Stable" Name="m_sluice_3_status" Units="....." Location="633" IsReadTag="0">
+                    <ListenersList>
+                        <Listener Path="main" Type="XMnemoShape" Name="m_sluice_3_nosens"/>
+                    </ListenersList>
+                    <FilterList/>
+                </Tag>
+                <Tag Active="1" Comment="" Marker="0" Type="Output register" Sense="Stable" Name="m_sluice_3_state" Units="....." Location="634" IsReadTag="0">
+                    <ListenersList>
+                        <Listener Path="main" Type="XMnemoMultiState" Name="m_sluice_3"/>
+                    </ListenersList>
+                    <FilterList/>
+                </Tag>
+                <Tag Active="1" Comment="" Marker="0" Type="Output register" Sense="Stable" Name="hr_635" Units="....." Location="635" IsReadTag="0">
+                    <ListenersList/>
+                    <FilterList/>
+                </Tag>
+                <Tag Active="1" Comment="" Marker="0" Type="Output register" Sense="Stable" Name="hr_636" Units="....." Location="636" IsReadTag="0">
+                    <ListenersList/>
+                    <FilterList/>
+                </Tag>
+                <Tag Active="1" Comment="" Marker="0" Type="Output register" Sense="Stable" Name="hr_637" Units="....." Location="637" IsReadTag="0">
+                    <ListenersList/>
+                    <FilterList/>
+                </Tag>
+                <Tag Active="1" Comment="" Marker="0" Type="Output register" Sense="Stable" Name="hr_638" Units="....." Location="638" IsReadTag="0">
+                    <ListenersList/>
+                    <FilterList/>
+                </Tag>
+                <Tag Active="1" Comment="" Marker="0" Type="Output register" Sense="Stable" Name="hr_639" Units="....." Location="639" IsReadTag="0">
+                    <ListenersList/>
+                    <FilterList/>
+                </Tag>
+                <Tag Active="1" Comment="" Marker="0" Type="Output register" Sense="Stable" Name="hr_640" Units="....." Location="640" IsReadTag="0">
+                    <ListenersList/>
+                    <FilterList/>
+                </Tag>
+                <Tag Active="1" DataFormat="UInt16" Comment="" Marker="0" Type="Output register" Sense="Stable" Name="m_fan_3_cmd" Units="....." Location="641" IsReadTag="0">
+                    <ListenersList/>
+                    <FilterList/>
+                </Tag>
+                <Tag Active="1" Comment="" Marker="0" Type="Output register" Sense="Stable" Name="m_fan_3_timeout" Units="....." Location="642" IsReadTag="0">
+                    <ListenersList/>
+                    <FilterList/>
+                </Tag>
+                <Tag Active="1" DataFormat="UInt16" Comment="" Marker="0" Type="Output register" Sense="Stable" Name="m_fan_3_status" Units="....." Location="643" IsReadTag="0">
+                    <ListenersList>
+                        <Listener Path="main" Type="XMnemoShape" Name="m_fan_3_nosens"/>
+                    </ListenersList>
+                    <FilterList/>
+                </Tag>
+                <Tag Active="1" Comment="" Marker="0" Type="Output register" Sense="Stable" Name="m_fan_3_state" Units="....." Location="644" IsReadTag="0">
+                    <ListenersList>
+                        <Listener Path="main" Type="XMnemoMultiState" Name="m_fan_3"/>
+                    </ListenersList>
+                    <FilterList/>
+                </Tag>
+                <Tag Active="1" Comment="" Marker="0" Type="Output register" Sense="Stable" Name="hr_645" Units="....." Location="645" IsReadTag="0">
+                    <ListenersList/>
+                    <FilterList/>
+                </Tag>
+                <Tag Active="1" Comment="" Marker="0" Type="Output register" Sense="Stable" Name="hr_646" Units="....." Location="646" IsReadTag="0">
+                    <ListenersList/>
+                    <FilterList/>
+                </Tag>
+                <Tag Active="1" Comment="" Marker="0" Type="Output register" Sense="Stable" Name="hr_647" Units="....." Location="647" IsReadTag="0">
+                    <ListenersList/>
+                    <FilterList/>
+                </Tag>
             </TagsList>
             <Device/>
             <ParamVarGroup>
@@ -13065,9 +13638,7 @@
     <GlobalVariablesList>
         <Group Marker="0" Name="engine_dlg">
             <GlobalVariable Retained="0" Type="Integer" Marker="0" Comments="" Name="dlg_cmd" Value="0">
-                <ListenersList>
-                    <Listener Path="main\" Type="Output register" Name="m3_5_cmd(4-91)"/>
-                </ListenersList>
+                <ListenersList/>
             </GlobalVariable>
             <GlobalVariable Retained="0" Type="Integer" Marker="0" Comments="" Name="dlg_status" Value="0">
                 <ListenersList>
@@ -13075,20 +13646,17 @@
                     <Listener Path="engine_dlg" Type="XMnemoRectangle" Name="Rectangle_14"/>
                     <Listener Path="engine_dlg" Type="XMnemoRectangle" Name="Rectangle_16"/>
                     <Listener Path="engine_dlg" Type="XMnemoRectangle" Name="di_closed"/>
-                    <Listener Path="main\" Type="Output register" Name="m3_5_status(4-93)"/>
                 </ListenersList>
             </GlobalVariable>
             <GlobalVariable Retained="0" Type="Integer" Marker="0" Comments="" Name="dlg_timeout" Value="0">
                 <ListenersList>
                     <Listener Path="engine_dlg" Type="XMnemoSpinBox" Name="SpinBox_4"/>
-                    <Listener Path="main\" Type="Output register" Name="m3_5_timeout(4-92)"/>
                 </ListenersList>
             </GlobalVariable>
             <GlobalVariable Retained="0" Type="Integer" Marker="0" Comments="" Name="dlg_state" Value="0">
                 <ListenersList>
                     <Listener Path="" Type="DataItem" Name="Custom model 0,0,0"/>
                     <Listener Path="" Type="DataItem" Name="Custom model 0,0,1"/>
-                    <Listener Path="main\" Type="Output register" Name="m3_5_state(4-94)"/>
                 </ListenersList>
             </GlobalVariable>
             <GlobalVariable Retained="0" Type="String" Marker="0" Comments="" Name="dlg_name" Value="">
@@ -13117,13 +13685,11 @@
             <GlobalVariable Retained="0" Type="Integer" Marker="0" Comments="" Name="dlg_warning_current_limit" Value="0">
                 <ListenersList>
                     <Listener Path="engine_dlg" Type="XMnemoSpinBox" Name="spin_current_limit"/>
-                    <Listener Path="main\" Type="Output register" Name="m3_5_warning_current_limit(4-96)"/>
                 </ListenersList>
             </GlobalVariable>
             <GlobalVariable Retained="0" Type="Integer" Marker="0" Comments="" Name="dlg_error_code" Value="0">
                 <ListenersList>
                     <Listener Path="" Type="DataItem" Name="Custom model 0,0,2"/>
-                    <Listener Path="main\" Type="Output register" Name="m3_5_fault_cause(4-97)"/>
                 </ListenersList>
             </GlobalVariable>
         </Group>
@@ -13434,7 +14000,7 @@
                             <Decor>
                                 <BaseDecor/>
                             </Decor>
-                            <ValueItem Value="4"/>
+                            <ValueItem Value="0"/>
                         </Item>
                         <Item>
                             <Pos Column="1" Row="0"/>
@@ -13456,7 +14022,7 @@
                             <Decor>
                                 <BaseDecor/>
                             </Decor>
-                            <ValueItem Value="4"/>
+                            <ValueItem Value="0"/>
                         </Item>
                         <Item>
                             <Pos Column="2" Row="0"/>
@@ -13470,17 +14036,17 @@
                                     <Element Key="1" Value="&lt;span style=&quot;color: darkred&quot;>Авария запуска&lt;/span>"/>
                                     <Element Key="2" Value="&lt;span style=&quot;color: darkred&quot;>Авария останова&lt;/span>"/>
                                     <Element Key="3" Value="&lt;span style=&quot;color: darkred&quot;>Авария работы&lt;/span>"/>
-                                    <Element Key="4" Value="&lt;span style=&quot;color: darkred&quot;>Аварийный стоп&lt;/span&gt;"/>
-                                    <Element Key="5" Value="&lt;span style=&quot;color: darkred&quot;>Подпор&lt;/span&gt;"/>
-                                    <Element Key="6" Value="&lt;span style=&quot;color: darkred&quot;>РДКС&lt;/span&gt;"/>
-                                    <Element Key="7" Value="&lt;span style=&quot;color: darkred&quot;>Сход верх&lt;/span&gt;"/>
-                                    <Element Key="8" Value="&lt;span style=&quot;color: darkred&quot;>Сход низ&lt;/span&gt;"/>
+                                    <Element Key="4" Value="&lt;span style=&quot;color: darkred&quot;>Аварийный стоп&lt;/span>"/>
+                                    <Element Key="5" Value="&lt;span style=&quot;color: darkred&quot;>Подпор&lt;/span>"/>
+                                    <Element Key="6" Value="&lt;span style=&quot;color: darkred&quot;>РДКС&lt;/span>"/>
+                                    <Element Key="7" Value="&lt;span style=&quot;color: darkred&quot;>Сход верх&lt;/span>"/>
+                                    <Element Key="8" Value="&lt;span style=&quot;color: darkred&quot;>Сход низ&lt;/span>"/>
                                 </Property>
                             </Format>
                             <Decor>
                                 <BaseDecor/>
                             </Decor>
-                            <ValueItem Value="2"/>
+                            <ValueItem Value="0"/>
                         </Item>
                         <Item>
                             <Pos Column="0" Row="1"/>

@@ -67,6 +67,19 @@ for i in range(21, 31):
     )
     tags['out'].update({f'do_{i}_{tag.addr}': tag for tag in module_tags})
 
+# А35 — DO модуль (ШСД), аспирация №2/№3
+module_tags = [OutTag(j) for j in range(1, 9)]
+modules.append(
+    OwenM110DoModule(
+        serial=serial_source.serial,
+        slave=35,
+        timeout=0.1,
+        tags=module_tags,
+        name='DO_35',
+    ),
+)
+tags['out'].update({f'do_35_{tag.addr}': tag for tag in module_tags})
+
 for i in (31, 32):
     module_tags = [InTag(j) for j in range(1, 9)]
     modules.append(

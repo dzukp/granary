@@ -17,6 +17,8 @@ class Top(IoObject, MechManager, ModbusDataObject):
         self.human_name = ''
         self.explosion_control_enabled = False
         self.aspiration = None
+        self.aspiration_2 = None
+        self.aspiration_3 = None
         self.general_system = None
         self.sound = None
         self.counter = 0
@@ -42,6 +44,12 @@ class Top(IoObject, MechManager, ModbusDataObject):
             self.module_names[self.__dict__[variable]] = f'А{i}'
         for i in (33, 34):
             variable = f'm_di_{i:02}'
+            self.__dict__[variable] = ModuleStateChannel()
+            self.modules.append(self.__dict__[variable])
+            self.module_names[self.__dict__[variable]] = f'А{i}'
+        # А35 — DO модуль (ШСД), аспирация №2/№3
+        for i in (35,):
+            variable = f'm_do_{i:02}'
             self.__dict__[variable] = ModuleStateChannel()
             self.modules.append(self.__dict__[variable])
             self.module_names[self.__dict__[variable]] = f'А{i}'
