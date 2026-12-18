@@ -25,7 +25,7 @@ class Releaser(Mechanism, ModbusDataObject):
         if self.di_explosion.val and not self.released:
             self.released = True
             self.logger.warning(f'{self.name}: explosion signal - RELEASED')
-            self.error('Взрыв, включение')
+            self.error('взрыв, включение')
         self.do_release.val = self.released
 
     def is_running(self):

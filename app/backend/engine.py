@@ -19,11 +19,13 @@ class Engine(Mechanism, ModbusDataObject):
     FAULT_START_TIMEOUT = 1
     FAULT_STOP_TIMEOUT = 2
     FAULT_RUNNING_LOST = 3
+    FAULT_EMERGENCY_STOP = 4
 
     FAULT_TEXTS = {
         FAULT_START_TIMEOUT: 'Авария запуска',
         FAULT_STOP_TIMEOUT: 'Авария остановки',
         FAULT_RUNNING_LOST: 'Авария работы',
+        FAULT_EMERGENCY_STOP: 'Аварийный стоп',
     }
 
     _save_attrs = ('timeout', 'disabled_di')
@@ -45,7 +47,9 @@ class Engine(Mechanism, ModbusDataObject):
     def process(self):
         # Если нет сигнала готовности и DI не игнорируются - переходим в NOT_READY
         if not self.disabled_di and not self.di_ready.val:
-            if self.state not in (self.FAULT, self.NOT_READY):
+            if self.state in (self.STARTING, self.RUNNING, self.STOPPING):
+                self._set_fault(self.FAULT_EMERGENCY_STOP)
+            elif self.state not in (self.FAULT, self.NOT_READY):
                 self._set_state(self.NOT_READY)
                 self.logger.warning(f'{self.name}: not ready')
                 self.error('не готов')
@@ -248,10 +252,10 @@ class SensoredEngine(Engine):
     """
 
     # Причины аварий по дополнительным датчикам
-    FAULT_PODPOR = 4
-    FAULT_SPEED = 5
-    FAULT_BELT_TOP = 6
-    FAULT_BELT_BOTTOM = 7
+    FAULT_PODPOR = 5
+    FAULT_SPEED = 6
+    FAULT_BELT_TOP = 7
+    FAULT_BELT_BOTTOM = 8
 
     FAULT_TEXTS = {
         **Engine.FAULT_TEXTS,

@@ -13470,10 +13470,11 @@
                                     <Element Key="1" Value="&lt;span style=&quot;color: darkred&quot;>Авария запуска&lt;/span>"/>
                                     <Element Key="2" Value="&lt;span style=&quot;color: darkred&quot;>Авария останова&lt;/span>"/>
                                     <Element Key="3" Value="&lt;span style=&quot;color: darkred&quot;>Авария работы&lt;/span>"/>
-                                    <Element Key="4" Value="&lt;span style=&quot;color: darkred&quot;>Подпор&lt;/span>"/>
-                                    <Element Key="5" Value="&lt;span style=&quot;color: darkred&quot;>РДКС&lt;/span>"/>
-                                    <Element Key="6" Value="&lt;span style=&quot;color: darkred&quot;>Сход верх&lt;/span>"/>
-                                    <Element Key="7" Value="&lt;span style=&quot;color: darkred&quot;>Сход низ&lt;/span>"/>
+                                    <Element Key="4" Value="&lt;span style=&quot;color: darkred&quot;>Аварийный стоп&lt;/span&gt;"/>
+                                    <Element Key="5" Value="&lt;span style=&quot;color: darkred&quot;>Подпор&lt;/span&gt;"/>
+                                    <Element Key="6" Value="&lt;span style=&quot;color: darkred&quot;>РДКС&lt;/span&gt;"/>
+                                    <Element Key="7" Value="&lt;span style=&quot;color: darkred&quot;>Сход верх&lt;/span&gt;"/>
+                                    <Element Key="8" Value="&lt;span style=&quot;color: darkred&quot;>Сход низ&lt;/span&gt;"/>
                                 </Property>
                             </Format>
                             <Decor>
