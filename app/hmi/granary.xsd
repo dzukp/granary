@@ -3073,9 +3073,9 @@
                 <Font size="14" family="MS Shell Dlg 2" bold="0" underline="0" strikeOut="0" italic="0"/>
                 <LabelProperties TextAlign="132"/>
             </MnemoObject>
-            <MnemoObject Cursor="0" Comment="" Type="XMnemoShape" Name="m6_2_nosens" ToolTip="" MnemoLayer="general" Group="Group_m6_2">
+            <MnemoObject Cursor="0" Comment="" Type="XMnemoShape" Name="m6_2_nosens" ToolTip="" MnemoLayer="general">
                 <Conversion Type="1" Bit="5"/>
-                <Geometry rect.top="1076" rect.bottom="1095" rect.left="655" rect.right="674"/>
+                <Geometry rect.top="1076" rect.bottom="1095" rect.left="770" rect.right="789"/>
                 <StandartProperies Freeze="0">
                     <Palette SystemPalette="1"/>
                     <EventList/>
@@ -3093,7 +3093,7 @@
             </MnemoObject>
             <MnemoObject Cursor="0" Comment="" Type="XMnemoRectangle" Name="m6_2_current_bottom" ToolTip="" MnemoLayer="general">
                 <Conversion Type="1" Bit="8"/>
-                <Geometry rect.top="1075" rect.bottom="1098" rect.left="687" rect.right="736"/>
+                <Geometry rect.top="1075" rect.bottom="1098" rect.left="802" rect.right="851"/>
                 <StandartProperies Freeze="0">
                     <Palette SystemPalette="1"/>
                     <EventList/>
@@ -3109,8 +3109,8 @@
                     <State g="170" r="255" a="255" b="0"/>
                 </States>
             </MnemoObject>
-            <MnemoObject Cursor="0" Comment="" Type="XMnemoTextLabel" Name="m6_2_current" ToolTip="" MnemoLayer="general" Group="Group_m6_2">
-                <Geometry rect.top="1074" rect.bottom="1097" rect.left="686" rect.right="735"/>
+            <MnemoObject Cursor="0" Comment="" Type="XMnemoTextLabel" Name="m6_2_current" ToolTip="" MnemoLayer="general">
+                <Geometry rect.top="1074" rect.bottom="1097" rect.left="801" rect.right="850"/>
                 <StandartProperies Freeze="0">
                     <Palette SystemPalette="1"/>
                     <EventList/>
@@ -3123,8 +3123,8 @@
                 <Font size="14" family="MS Shell Dlg 2" bold="0" underline="0" strikeOut="0" italic="0"/>
                 <LabelProperties TextAlign="132"/>
             </MnemoObject>
-            <MnemoObject Cursor="1" Comment="" Type="XMnemoMultiState" Name="m6_2" ToolTip="" MnemoLayer="general" Group="Group_m6_2">
-                <Geometry rect.top="1104" rect.bottom="1123" rect.left="600" rect.right="939"/>
+            <MnemoObject Cursor="1" Comment="" Type="XMnemoMultiState" Name="m6_2" ToolTip="" MnemoLayer="general">
+                <Geometry rect.top="1104" rect.bottom="1123" rect.left="709" rect.right="939"/>
                 <StandartProperies Freeze="0">
                     <Palette SystemPalette="1"/>
                     <EventList>
@@ -3182,8 +3182,8 @@
                     <State Bitmap_collection="scheme" Name="К 6.2_darkyellow.svg"/>
                 </States>
             </MnemoObject>
-            <MnemoObject Cursor="0" Comment="" Type="XMnemoTextLabel" Name="m6_2_lbl" ToolTip="" MnemoLayer="general" Group="Group_m6_2">
-                <Geometry rect.top="1074" rect.bottom="1097" rect.left="616" rect.right="645"/>
+            <MnemoObject Cursor="0" Comment="" Type="XMnemoTextLabel" Name="m6_2_lbl" ToolTip="" MnemoLayer="general">
+                <Geometry rect.top="1074" rect.bottom="1097" rect.left="731" rect.right="760"/>
                 <StandartProperies Freeze="0">
                     <Palette SystemPalette="1"/>
                     <EventList/>
@@ -5528,7 +5528,7 @@
             </MnemoObject>
             <MnemoObject Width="2" Cursor="0" EndTipStyle="1" Comment="" Type="XMnemoLine" Name="arrow_m6_2" ToolTip="" MnemoLayer="arrow" Style="1">
                 <Conversion Type="1" Bit="7"/>
-                <Geometry rect.top="1128" rect.bottom="1172" rect.left="611" rect.right="613"/>
+                <Geometry rect.top="1128" rect.bottom="1172" rect.left="714" rect.right="716"/>
                 <StandartProperies Freeze="0">
                     <Palette SystemPalette="1"/>
                     <EventList/>
@@ -5541,8 +5541,8 @@
                     <State g="255" r="0" a="255" b="0"/>
                 </States>
                 <Points>
-                    <Point x="612" y="1129"/>
-                    <Point x="612" y="1171"/>
+                    <Point x="715" y="1129"/>
+                    <Point x="715" y="1171"/>
                 </Points>
             </MnemoObject>
             <MnemoObject Width="2" Cursor="0" EndTipStyle="1" Comment="" Type="XMnemoLine" Name="arrow_m8_7_m6_2" ToolTip="" MnemoLayer="arrow" Style="1">
@@ -5843,7 +5843,7 @@
                 <LabelProperties TextAlign="132"/>
             </MnemoObject>
             <MnemoObject Cursor="0" Comment="" Type="XMnemoRectangle" Name="Rectangle_216" ToolTip="" MnemoLayer="arrow">
-                <Geometry rect.top="1180" rect.bottom="1299" rect.left="381" rect.right="780"/>
+                <Geometry rect.top="1180" rect.bottom="1299" rect.left="366" rect.right="765"/>
                 <StandartProperies Freeze="0">
                     <Palette SystemPalette="1"/>
                     <EventList/>
@@ -8702,7 +8702,7 @@
                 <Image_file Bitmap_collection="scheme" Name="Б 17.3.svg"/>
             </MnemoObject>
             <MnemoObject Cursor="1" Comment="" Type="XMnemoMultiState" Name="m_shk_1" ToolTip="" MnemoLayer="general" Group="Group_m_shk_1_lbl">
-                <Geometry rect.top="1191" rect.bottom="1210" rect.left="456" rect.right="755"/>
+                <Geometry rect.top="1192" rect.bottom="1211" rect.left="436" rect.right="735"/>
                 <StandartProperies Freeze="0">
                     <Palette SystemPalette="1"/>
                     <EventList>
@@ -8761,7 +8761,7 @@
                 </States>
             </MnemoObject>
             <MnemoObject Cursor="0" Comment="" Type="XMnemoTextLabel" Name="m_shk_1_lbl" ToolTip="" MnemoLayer="general" Group="Group_m_shk_1_lbl">
-                <Geometry rect.top="1189" rect.bottom="1212" rect.left="412" rect.right="442"/>
+                <Geometry rect.top="1190" rect.bottom="1213" rect.left="392" rect.right="422"/>
                 <StandartProperies Freeze="0">
                     <Palette SystemPalette="1"/>
                     <EventList/>
@@ -8775,7 +8775,7 @@
                 <LabelProperties TextAlign="132"/>
             </MnemoObject>
             <MnemoObject Cursor="1" Comment="" Type="XMnemoMultiState" Name="m_z1" ToolTip="" MnemoLayer="general" Group="Group_m_z1_nosens">
-                <Geometry rect.top="1224" rect.bottom="1238" rect.left="672" rect.right="746"/>
+                <Geometry rect.top="1222" rect.bottom="1236" rect.left="650" rect.right="724"/>
                 <StandartProperies Freeze="0">
                     <Palette SystemPalette="1"/>
                     <EventList>
@@ -8834,7 +8834,7 @@
                 </States>
             </MnemoObject>
             <MnemoObject Cursor="0" Comment="" Type="XMnemoTextLabel" Name="m_z1_lbl" ToolTip="" MnemoLayer="general" Group="Group_m_z1_nosens">
-                <Geometry rect.top="1220" rect.bottom="1243" rect.left="641" rect.right="670"/>
+                <Geometry rect.top="1218" rect.bottom="1241" rect.left="619" rect.right="648"/>
                 <StandartProperies Freeze="0">
                     <Palette SystemPalette="1"/>
                     <EventList/>
@@ -8848,7 +8848,7 @@
                 <LabelProperties TextAlign="132"/>
             </MnemoObject>
             <MnemoObject Cursor="1" Comment="" Type="XMnemoMultiState" Name="m_z2" ToolTip="" MnemoLayer="general" Group="Group_m_z2_nosens">
-                <Geometry rect.top="1224" rect.bottom="1238" rect.left="552" rect.right="626"/>
+                <Geometry rect.top="1222" rect.bottom="1236" rect.left="527" rect.right="601"/>
                 <StandartProperies Freeze="0">
                     <Palette SystemPalette="1"/>
                     <EventList>
@@ -8907,7 +8907,7 @@
                 </States>
             </MnemoObject>
             <MnemoObject Cursor="0" Comment="" Type="XMnemoTextLabel" Name="m_z2_lbl" ToolTip="" MnemoLayer="general" Group="Group_m_z2_nosens">
-                <Geometry rect.top="1220" rect.bottom="1243" rect.left="521" rect.right="550"/>
+                <Geometry rect.top="1218" rect.bottom="1241" rect.left="496" rect.right="525"/>
                 <StandartProperies Freeze="0">
                     <Palette SystemPalette="1"/>
                     <EventList/>
@@ -8922,7 +8922,7 @@
             </MnemoObject>
             <MnemoObject Cursor="0" Comment="" Type="XMnemoShape" Name="di_silo_1_full" ToolTip="" MnemoLayer="arrow" Group="Group_di_silo_1_full">
                 <Conversion Type="1" Bit="0"/>
-                <Geometry rect.top="1260" rect.bottom="1281" rect.left="711" rect.right="732"/>
+                <Geometry rect.top="1260" rect.bottom="1281" rect.left="686" rect.right="707"/>
                 <StandartProperies Freeze="0">
                     <Palette SystemPalette="1"/>
                     <EventList/>
@@ -8939,7 +8939,7 @@
                 </States>
             </MnemoObject>
             <MnemoObject Cursor="0" Comment="" Type="XMnemoTextLabel" Name="di_silo_1_full_lbl" ToolTip="" MnemoLayer="arrow" Group="Group_di_silo_1_full">
-                <Geometry rect.top="1259" rect.bottom="1282" rect.left="689" rect.right="709"/>
+                <Geometry rect.top="1259" rect.bottom="1282" rect.left="664" rect.right="684"/>
                 <StandartProperies Freeze="0">
                     <Palette SystemPalette="1"/>
                     <EventList/>
@@ -8954,7 +8954,7 @@
             </MnemoObject>
             <MnemoObject Cursor="0" Comment="" Type="XMnemoShape" Name="di_silo_2_full" ToolTip="" MnemoLayer="arrow" Group="Group_di_silo_2_full">
                 <Conversion Type="1" Bit="1"/>
-                <Geometry rect.top="1260" rect.bottom="1281" rect.left="591" rect.right="612"/>
+                <Geometry rect.top="1260" rect.bottom="1281" rect.left="566" rect.right="587"/>
                 <StandartProperies Freeze="0">
                     <Palette SystemPalette="1"/>
                     <EventList/>
@@ -8971,7 +8971,7 @@
                 </States>
             </MnemoObject>
             <MnemoObject Cursor="0" Comment="" Type="XMnemoTextLabel" Name="di_silo_2_full_lbl" ToolTip="" MnemoLayer="arrow" Group="Group_di_silo_2_full">
-                <Geometry rect.top="1259" rect.bottom="1282" rect.left="569" rect.right="589"/>
+                <Geometry rect.top="1259" rect.bottom="1282" rect.left="544" rect.right="564"/>
                 <StandartProperies Freeze="0">
                     <Palette SystemPalette="1"/>
                     <EventList/>
@@ -8986,7 +8986,7 @@
             </MnemoObject>
             <MnemoObject Cursor="0" Comment="" Type="XMnemoShape" Name="di_silo_3_full" ToolTip="" MnemoLayer="arrow" Group="Group_di_silo_3_full">
                 <Conversion Type="1" Bit="2"/>
-                <Geometry rect.top="1260" rect.bottom="1281" rect.left="481" rect.right="502"/>
+                <Geometry rect.top="1260" rect.bottom="1281" rect.left="456" rect.right="477"/>
                 <StandartProperies Freeze="0">
                     <Palette SystemPalette="1"/>
                     <EventList/>
@@ -9003,7 +9003,7 @@
                 </States>
             </MnemoObject>
             <MnemoObject Cursor="0" Comment="" Type="XMnemoTextLabel" Name="di_silo_3_full_lbl" ToolTip="" MnemoLayer="arrow" Group="Group_di_silo_3_full">
-                <Geometry rect.top="1259" rect.bottom="1282" rect.left="459" rect.right="479"/>
+                <Geometry rect.top="1259" rect.bottom="1282" rect.left="434" rect.right="454"/>
                 <StandartProperies Freeze="0">
                     <Palette SystemPalette="1"/>
                     <EventList/>
