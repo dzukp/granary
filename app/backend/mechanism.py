@@ -22,13 +22,24 @@ class Mechanism(IoObject, DBLoggerMixin):
         self.next_mechanisms: list[Mechanism] = []
 
     def init(self):
+        if not self.next_mechanisms:
+            return
         next_mech_names = self.next_mechanisms
         self.next_mechanisms = []
+        root = self.parent
+        while root.parent is not None:
+            root = root.parent
         for next_mech in next_mech_names:
-            for child in self.parent.children:
-                if child.name == next_mech:
-                    self.next_mechanisms.append(child)
-                    break
+            found = next(
+                (obj for obj in root.get_all_objects() if obj.name == next_mech),
+                None,
+            )
+            if found is not None:
+                self.next_mechanisms.append(found)
+            else:
+                self.logger.error(
+                    f'{self.name}: next mechanism `{next_mech}` not found',
+                )
 
     def is_running(self):
         raise NotImplementedError

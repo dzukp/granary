@@ -1,5 +1,4 @@
 from time import time, sleep
-import logging
 
 from .logged_object import LoggedObject
 from .channel import InChannel, OutChannel, InOutChannel
@@ -7,7 +6,6 @@ from .timer import default_periodic_clock
 
 
 class Controller(LoggedObject):
-
     def __init__(self):
         super().__init__('Controller')
         self.tag_server = None
@@ -44,24 +42,25 @@ class Controller(LoggedObject):
         self.supervisor_manager.init()
 
     def test_channel_attaching(self):
-        in_tag_atached_channel_names = []
+        in_tag_attached_channels = set()
         for tag in self.tag_server.in_tags:
-            in_tag_atached_channel_names += [ch.name for ch in tag.channels]
-        out_tag_atached_channel_names = []
+            in_tag_attached_channels.update(id(ch) for ch in tag.channels)
+        out_tag_attached_channels = set()
         for tag in self.tag_server.out_tags:
             if tag.channel is not None:
-                out_tag_atached_channel_names.append(tag.channel.name)
+                out_tag_attached_channels.add(id(tag.channel))
         for channel in self.top_object.get_all_channels():
             if channel.name:
                 if isinstance(channel, (InChannel, InOutChannel)):
-                    count = in_tag_atached_channel_names.count(channel.name)
-                    if count == 0:
-                        self.logger.warning(f'{type(channel).__name__} `{channel.name} has no attached tag')
-                    elif count > 1:
-                        self.logger.warning(f'{type(channel).__name__} `{channel.name}` has more 1 attached tag')
+                    if id(channel) not in in_tag_attached_channels:
+                        self.logger.warning(
+                            f'{type(channel).__name__} `{channel.name}` has no attached tag'
+                        )
                 if isinstance(channel, (OutChannel, InOutChannel)):
-                    if channel.name not in out_tag_atached_channel_names:
-                        self.logger.warning(f'{type(channel).__name__} `{channel.name}` has no attached tag')
+                    if id(channel) not in out_tag_attached_channels:
+                        self.logger.warning(
+                            f'{type(channel).__name__} `{channel.name}` has no attached tag'
+                        )
             else:
                 self.logger.warning('Channel has no name')
 

@@ -21,7 +21,7 @@ class Valve(Mechanism, ModbusDataObject):
         super().__init__(name, parent)
         self.do_open = OutChannel(False)
         self.do_close = OutChannel(False)
-        self.di_ready = InChannel(False)
+        self.di_ready = InChannel(True)
         self.di_opened = InChannel(False)
         self.di_closed = InChannel(False)
         self.human_name = ''
@@ -140,7 +140,7 @@ class Valve(Mechanism, ModbusDataObject):
     def is_running(self):
         if not self.enabled:
             return False
-        return self.state in (self.OPENING, self.CLOSING)
+        return self.state == self.OPENED
 
     def is_fault(self):
         return self.state == self.FAULT

@@ -128,6 +128,9 @@ function init() {
 	mechanisms['m8_11'] = new Valve('m8_11', 'Задвижка 8.11')
 	mechanisms['m8_12'] = new Valve('m8_12', 'Задвижка 8.12')
 	mechanisms['m8_13'] = new Valve('m8_13', 'Задвижка 8.13')
+	mechanisms['m_shk_1'] = new Engine('m_shk_1', 'Шнековый конвейер')
+	mechanisms['m_z1'] = new Valve('m_z1', 'Задвижка 1')
+	mechanisms['m_z2'] = new Valve('m_z2', 'Задвижка 2')
 
     resetCurrentMech()
 
@@ -201,6 +204,14 @@ function showDlg(mech_name) {
             scadaPrint('hide')
         }
     }
+
+    const conveyers = ['m1_5', 'm1_6', 'm1_7', 'm1_8', 'm1_9', 'm1_10', 'm1_11', 'm1_12']
+	getScreen('engine_dlg').getObject('brn_silo_1_full').setEnabled(conveyers.indexOf(mech_name) != -1)
+	getScreen('engine_dlg').getObject('brn_silo_2_full').setEnabled(conveyers.indexOf(mech_name) != -1)
+	getScreen('engine_dlg').getObject('brn_silo_3_full').setEnabled(conveyers.indexOf(mech_name) != -1)
+	getScreen('engine_dlg').getObject('chk_silo_1_full').setVisible(conveyers.indexOf(mech_name) != -1)
+	getScreen('engine_dlg').getObject('chk_silo_2_full').setVisible(conveyers.indexOf(mech_name) != -1)
+	getScreen('engine_dlg').getObject('chk_silo_3_full').setVisible(conveyers.indexOf(mech_name) != -1)
 }
 
 
@@ -214,9 +225,24 @@ function resetCurrentMech() {
 }
 
 
-function test() {
-	getScreen('engine_dlg').getObject('pusk')
+function toggleSiloFullSenser(num) {
+	if (num < 1 || num > 3)
+		return
+	var status = current.status.getValue()
+	var statusBit = 8 + num
+	var setBit = 7 + (num - 1) * 2
+	var clearBit = setBit + 1
+	var cmd = (status & (1 << statusBit))
+		? (1 << clearBit)
+		: (1 << setBit)
+	getGlobalVar('dlg_cmd').setIntData(cmd)
+}
 
+
+function test() {
+	// getScreen('engine_dlg').getObject('pusk')
+    const conveyers =['m1_5', 'm1_6', 'm1_7', 'm1_8', 'm1_9', 'm1_10', 'm1_11', 'm1_12']
+    scadaPrint(conveyers.indexOf('m1_6'))
 }
 
 

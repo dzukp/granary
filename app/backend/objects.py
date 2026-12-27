@@ -1,6 +1,7 @@
 import settings
 from aspiration import Aspiration
-from engine import Engine, SensoredEngine
+from engine import Engine, OverflowEngine, SensoredEngine
+from feed_mill import FeedMill
 from general_system import GeneralSystem
 from releaser import Releaser
 from silo import Silo
@@ -202,20 +203,26 @@ mechanisms = {
         'di_speed': 'di_33_22',
     },
     'conveyer_1_8': {
-        'class': Engine,
+        'class': OverflowEngine,
         'human_name': 'Конвейер шнековый 1.8',
         'mb_cells_idx': 240,
         'do_start': 'do_24_3',
         'di_ready': 'di_5_5',
         'di_started': 'di_5_6',
+        'di_silo_1_full': 'di_9_4',
+        'di_silo_2_full': 'di_9_5',
+        'di_silo_3_full': 'di_9_6',
     },
     'conveyer_1_7': {
-        'class': Engine,
+        'class': OverflowEngine,
         'human_name': 'Конвейер шнековый 1.7',
         'mb_cells_idx': 250,
         'do_start': 'do_24_4',
         'di_ready': 'di_5_7',
         'di_started': 'di_5_8',
+        'di_silo_1_full': 'di_9_4',
+        'di_silo_2_full': 'di_9_5',
+        'di_silo_3_full': 'di_9_6',
     },
     # А6 (DI) / А24 (DO)
     'conveyer_6_2': {
@@ -228,55 +235,74 @@ mechanisms = {
         'ai_current': 'ai_31_8',
         'di_podpor': 'di_33_23',
         'di_speed': 'di_33_24',
+        'next_mechanisms': ['valve_8_8', 'conveyer_feed_1'],
     },
     'conveyer_1_6': {
-        'class': Engine,
+        'class': OverflowEngine,
         'human_name': 'Конвейер шнековый 1.6',
         'mb_cells_idx': 270,
         'do_start': 'do_24_6',
         'di_ready': 'di_6_3',
         'di_started': 'di_6_4',
+        'di_silo_1_full': 'di_9_4',
+        'di_silo_2_full': 'di_9_5',
+        'di_silo_3_full': 'di_9_6',
     },
     'conveyer_1_5': {
-        'class': Engine,
+        'class': OverflowEngine,
         'human_name': 'Конвейер шнековый 1.5',
         'mb_cells_idx': 280,
         'do_start': 'do_24_7',
         'di_ready': 'di_6_5',
         'di_started': 'di_6_6',
+        'di_silo_1_full': 'di_9_4',
+        'di_silo_2_full': 'di_9_5',
+        'di_silo_3_full': 'di_9_6',
     },
     'conveyer_1_9': {
-        'class': Engine,
+        'class': OverflowEngine,
         'human_name': 'Конвейер шнековый 1.9',
         'mb_cells_idx': 290,
         'do_start': 'do_24_8',
         'di_ready': 'di_6_7',
         'di_started': 'di_6_8',
+        'di_silo_1_full': 'di_9_4',
+        'di_silo_2_full': 'di_9_5',
+        'di_silo_3_full': 'di_9_6',
     },
     # А7 (DI) / А25 (DO)
     'conveyer_1_10': {
-        'class': Engine,
+        'class': OverflowEngine,
         'human_name': 'Конвейер шнековый 1.10',
         'mb_cells_idx': 300,
         'do_start': 'do_25_1',
         'di_ready': 'di_7_1',
         'di_started': 'di_7_2',
+        'di_silo_1_full': 'di_9_4',
+        'di_silo_2_full': 'di_9_5',
+        'di_silo_3_full': 'di_9_6',
     },
     'conveyer_1_11': {
-        'class': Engine,
+        'class': OverflowEngine,
         'human_name': 'Конвейер шнековый 1.11',
         'mb_cells_idx': 310,
         'do_start': 'do_25_2',
         'di_ready': 'di_7_3',
         'di_started': 'di_7_4',
+        'di_silo_1_full': 'di_9_4',
+        'di_silo_2_full': 'di_9_5',
+        'di_silo_3_full': 'di_9_6',
     },
     'conveyer_1_12': {
-        'class': Engine,
+        'class': OverflowEngine,
         'human_name': 'Конвейер шнековый 1.12',
         'mb_cells_idx': 320,
         'do_start': 'do_25_3',
         'di_ready': 'di_7_5',
         'di_started': 'di_7_6',
+        'di_silo_1_full': 'di_9_4',
+        'di_silo_2_full': 'di_9_5',
+        'di_silo_3_full': 'di_9_6',
     },
     'conveyer_6_5': {
         'class': SensoredEngine,
@@ -598,6 +624,34 @@ mechanisms = {
         'di_top_level': 'di_18_6',
         'human_name': 'Силос 12',
     },
+    # ШК1 — шнековый конвейер
+    'conveyer_feed_1': {
+        'class': Engine,
+        'human_name': 'Шнековый конвейер 1',
+        'mb_cells_idx': 650,
+        'do_start': 'do_23_7',
+        'di_started': 'di_13_8',
+    },
+    # З1 — задвижка
+    'valve_feed_1': {
+        'class': Valve,
+        'human_name': 'Задвижка 1',
+        'mb_cells_idx': 660,
+        'do_open': 'do_23_3',
+        'do_close': 'do_23_4',
+        'di_opened': 'di_9_7',
+        'di_closed': 'di_9_8',
+    },
+    # З2 — задвижка
+    'valve_feed_2': {
+        'class': Valve,
+        'human_name': 'Задвижка 2',
+        'mb_cells_idx': 670,
+        'do_open': 'do_23_5',
+        'do_close': 'do_23_6',
+        'di_opened': 'di_13_6',
+        'di_closed': 'di_13_7',
+    },
 }
 
 
@@ -672,7 +726,22 @@ objects = {
             'general_system': {
                 'class': GeneralSystem,
                 'mb_cells_idx': 20,
-                'children': mechanisms,
+                'children': {
+                    'feed_mill': {
+                        'class': FeedMill,
+                        'mb_cells_idx': 680,
+                        'human_name': 'Кормоцех',
+                        'di_silo_1_full': 'di_9_4',
+                        'di_silo_2_full': 'di_9_5',
+                        'di_silo_3_full': 'di_9_6',
+                        'children': {
+                            **pop_mechanisms(
+                                'conveyer_feed_1', 'valve_feed_1', 'valve_feed_2'
+                            )
+                        },
+                    },
+                    **mechanisms,
+                },
                 'di_silos_ready': 'di_16_4',
                 'di_socket_1': 'di_9_1',
                 'di_socket_2': 'di_9_2',

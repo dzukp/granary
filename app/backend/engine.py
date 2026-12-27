@@ -34,7 +34,7 @@ class Engine(Mechanism, ModbusDataObject):
         super().__init__(name, parent)
         self.do_start = OutChannel(False)
         self.di_started = InChannel(False)
-        self.di_ready = InChannel(False)
+        self.di_ready = InChannel(True)
         self.disabled_di = False
         self.human_name = ''
         self.enabled = True
@@ -241,6 +241,80 @@ class Engine(Mechanism, ModbusDataObject):
             }
         else:
             return {}
+
+
+class OverflowEngine(Engine):
+    """Привод с контролем переполнения бункеров.
+
+    Для каждого из трёх датчиков переполнения можно назначить останов
+    конвейера. Назначенные датчики хранятся в битовой маске overflow_mask
+    (бит 0 - датчик 1, бит 1 - датчик 2, бит 2 - датчик 3).
+    """
+
+    _save_attrs = Engine._save_attrs + ('overflow_mask',)
+
+    # Биты команды: назначить / снять датчик
+    CMD_SET_BITS = (7, 9, 11)
+    CMD_CLEAR_BITS = (8, 10, 12)
+    # Биты статуса: датчик назначен для останова
+    STATUS_BITS = (9, 10, 11)
+
+    def __init__(self, name, parent):
+        super().__init__(name, parent)
+        self.di_silo_1_full = InChannel(False)
+        self.di_silo_2_full = InChannel(False)
+        self.di_silo_3_full = InChannel(False)
+        self.overflow_mask = 0
+
+    def _overflow_sensors(self):
+        return (self.di_silo_1_full, self.di_silo_2_full, self.di_silo_3_full)
+
+    def _check_overflow(self):
+        if not self.overflow_mask:
+            return False
+        for idx, sensor in enumerate(self._overflow_sensors()):
+            if self.overflow_mask & (1 << idx) and sensor.val:
+                return True
+        return False
+
+    def process(self):
+        if self.state in (self.STARTING, self.RUNNING) and self._check_overflow():
+            self._set_state(self.STOPPING)
+            self.logger.warning(
+                f'{self.name}: silo full -> STOPPING (mask={self.overflow_mask})',
+            )
+            self.warning('бункер заполнен -> останов')
+        super().process()
+
+    def mb_input(self, start_addr, data):
+        super().mb_input(start_addr, data)
+        if self.mb_cells_idx is None:
+            return
+        zero_addr = self.mb_cells_idx - start_addr
+        cmd = data[zero_addr]
+        mask = self.overflow_mask
+        for idx in range(3):
+            if cmd & (1 << self.CMD_SET_BITS[idx]):
+                mask |= 1 << idx
+            if cmd & (1 << self.CMD_CLEAR_BITS[idx]):
+                mask &= ~(1 << idx)
+        if mask != self.overflow_mask:
+            self.overflow_mask = mask
+            self.save()
+            self.logger.info(
+                f'{self.name}: overflow mask set to 0b{mask:03b}',
+            )
+
+    def mb_output(self, start_addr):
+        result = super().mb_output(start_addr)
+        if self.mb_cells_idx is not None:
+            status_key = self.mb_cells_idx + 2
+            status = result[status_key]
+            for idx in range(3):
+                if self.overflow_mask & (1 << idx):
+                    status |= 1 << self.STATUS_BITS[idx]
+            result[status_key] = status
+        return result
 
 
 class SensoredEngine(Engine):
